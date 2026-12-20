@@ -652,7 +652,7 @@ class App:
         if MAN is None:
             return []
         fs = [f for f in MAN['files'] if f.get('kind') in ('mod', 'resourcepack', 'shader')
-              and not f['path'].endswith('.txt')]
+              and not f['path'].endswith('.txt') and not f.get('library')]
         rows = []
         for kind, label in (('mod', 'Mods'), ('resourcepack', 'Resource packs'), ('shader', 'Shader')):
             part = sorted([f for f in fs if f['kind'] == kind], key=lambda f: (f.get('title') or f['path']).lower())
@@ -752,8 +752,9 @@ class App:
         self.panel(img, 30, 26, W - 31, 292)
         rows = self.mod_rows()
         n_cfg = sum(1 for f in MAN['files'] if f.get('kind') == 'config')
+        n_lib = sum(1 for f in MAN['files'] if f.get('library'))
         self.text(img, W // 2, 33, 'O que vem no modpack (versão %d)' % MAN['version'], (255, 255, 160), center=True)
-        self.text(img, W // 2, 43, '+ %d arquivos de configuração e o server já salvo no Multiplayer' % n_cfg,
+        self.text(img, W // 2, 43, '+ %d bibliotecas (dependências), %d configs e o server já salvo' % (n_lib, n_cfg),
                   (130, 130, 130), center=True)
         vis = (self.LIST_Y1 - self.LIST_Y0) // self.ROW
         self.scroll = max(0, min(self.max_scroll(), self.scroll))
