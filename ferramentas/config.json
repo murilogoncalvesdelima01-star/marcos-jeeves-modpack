@@ -4,5 +4,9 @@
  "instancia": "C:\\Users\\Pichau\\AppData\\Roaming\\PrismLauncher\\instances\\Marcos Jeeves",
  "nome": "Marcos Jeeves Edition",
  "server": "MarcosJeevesX.aternos.me",
- "instalador_versao": 3
+ "instalador_versao": 3,
+ "nao_e_biblioteca": [
+  "More Culling",
+  "Voice Chat Interaction"
+ ]
 }

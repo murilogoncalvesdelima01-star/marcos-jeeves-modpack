@@ -1,6 +1,6 @@
 {
  "name": "Marcos Jeeves Edition",
- "version": 3,
+ "version": 4,
  "minecraft": "26.2",
  "loader": "0.19.5",
  "shader": "ComplementaryReimagined_r5.9.3.zip",
@@ -844,8 +844,7 @@
    "title": "More Culling",
    "desc": "A mod that changes how multiple types of culling are handled in order to improve performance",
    "icon": "https://cdn.modrinth.com/data/51shyZVL/c51b07193b56e952269ef50101d12aecba2b4747_96.webp",
-   "page": "https://modrinth.com/project/moreculling",
-   "library": true
+   "page": "https://modrinth.com/project/moreculling"
   },
   {
    "path": "mods/mru-1.0.41+26.2-fabric.jar",
@@ -1135,8 +1134,7 @@
    "title": "Voice Chat Interaction",
    "desc": "Voice chat skulk sensor activation and warden detection",
    "icon": "https://cdn.modrinth.com/data/qsSP2ZZ0/icon.png",
-   "page": "https://modrinth.com/project/voice-chat-interaction",
-   "library": true
+   "page": "https://modrinth.com/project/voice-chat-interaction"
   },
   {
    "path": "mods/visuality-0.7.15+26.3.jar",

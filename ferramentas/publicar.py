@@ -246,6 +246,9 @@ for e in files:
         print('  (sem info de %s: %s)' % (name, ex))
     if not e.get('icon'):
         e.pop('icon', None)
+for e in files:
+    if e.get('title') in CFG.get('nao_e_biblioteca', []):
+        e.pop('library', None)
 for f in os.listdir(icon_dir):
     if f not in used_icons:
         os.remove(os.path.join(icon_dir, f))
