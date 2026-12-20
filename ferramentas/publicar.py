@@ -165,11 +165,89 @@ if upload:
         run('gh', 'release', 'upload', TAG, '--repo', GH, '--clobber', *names[i:i + 25])
     shutil.rmtree(stage, ignore_errors=True)
 
+# ------------------------------------------------------------------ nome, descrição e ícone (pra aba de mods)
+import io, zipfile
+from PIL import Image
+
+pids = sorted({v['project_id'] for v in mr.values()})
+projects = {}
+for i in range(0, len(pids), 80):
+    u = 'https://api.modrinth.com/v2/projects?ids=' + urllib.request.quote(json.dumps(pids[i:i + 80]))
+    for p in json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60)):
+        projects[p['id']] = p
+icon_dir = os.path.join(REPO, 'icones')
+os.makedirs(icon_dir, exist_ok=True)
+raw_icons = 'https://raw.githubusercontent.com/%s/main/icones/' % GH
+used_icons = set()
+
+
+def clean(s):
+    return re.sub('§.', '', s or '').strip()
+
+
+def mcmeta_desc(d):
+    if isinstance(d, str):
+        return d
+    if isinstance(d, dict):
+        return (d.get('text') or '') + ''.join(mcmeta_desc(x) for x in d.get('extra', []))
+    if isinstance(d, list):
+        return ''.join(mcmeta_desc(x) for x in d)
+    return ''
+
+
+def save_icon(h, data):
+    try:
+        im = Image.open(io.BytesIO(data)).convert('RGBA')
+        im.thumbnail((64, 64), Image.NEAREST if max(im.size) <= 64 else Image.LANCZOS)
+        im.save(os.path.join(icon_dir, h + '.png'))
+        used_icons.add(h + '.png')
+        return raw_icons + h + '.png'
+    except Exception:
+        return None
+
+
+local_of = {p: l for p, l, k in items}
+for e in files:
+    if e['kind'] not in ('mod', 'resourcepack', 'shader') or e['path'].endswith('.txt'):
+        continue
+    v = mr.get(e['sha1'])
+    pj = projects.get(v['project_id']) if v else None
+    if pj:
+        e['title'], e['desc'], e['icon'] = pj['title'], pj.get('description', ''), pj.get('icon_url')
+        e['page'] = 'https://modrinth.com/project/' + pj.get('slug', pj['id'])
+        continue
+    name = os.path.basename(e['path'])
+    e['title'], e['desc'] = re.sub(r'\.(jar|zip)$', '', clean(name)), ''
+    try:
+        z = zipfile.ZipFile(local_of[e['path']])
+        if e['kind'] == 'mod':
+            fm = json.loads(z.read('fabric.mod.json').decode('utf-8', 'ignore'), strict=False)
+            e['title'] = fm.get('name') or e['title']
+            e['desc'] = fm.get('description', '')
+            ic = fm.get('icon')
+            if isinstance(ic, dict):
+                ic = ic[max(ic, key=lambda k: int(k))]
+            if ic:
+                e['icon'] = save_icon(e['sha1'], z.read(ic.lstrip('/')))
+        else:
+            if 'pack.mcmeta' in z.namelist():
+                e['desc'] = clean(mcmeta_desc(json.loads(z.read('pack.mcmeta').decode('utf-8', 'ignore'),
+                                                         strict=False).get('pack', {}).get('description')))
+            if 'pack.png' in z.namelist():
+                e['icon'] = save_icon(e['sha1'], z.read('pack.png'))
+    except Exception as ex:
+        print('  (sem info de %s: %s)' % (name, ex))
+    if not e.get('icon'):
+        e.pop('icon', None)
+for f in os.listdir(icon_dir):
+    if f not in used_icons:
+        os.remove(os.path.join(icon_dir, f))
+
 # ------------------------------------------------------------------ manifest
 mpath = os.path.join(REPO, 'manifest.json')
 old = json.load(open(mpath, encoding='utf-8')) if os.path.exists(mpath) else {'version': 0, 'files': []}
-old_set = {(f['path'], f['sha1']) for f in old['files']}
-new_set = {(f['path'], f['sha1']) for f in files}
+old_set = {json.dumps(f, sort_keys=True) for f in old['files']}
+new_set = {json.dumps(f, sort_keys=True) for f in files}
 if old_set == new_set and old.get('minecraft') == mc_ver and old.get('loader') == loader:
     print('Nada mudou desde a versão %s. Nada pra publicar.' % old['version'])
     sys.exit(0)

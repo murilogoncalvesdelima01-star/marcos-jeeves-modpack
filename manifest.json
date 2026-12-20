@@ -1,6 +1,6 @@
 {
  "name": "Marcos Jeeves Edition",
- "version": 1,
+ "version": 2,
  "minecraft": "26.2",
  "loader": "0.19.5",
  "shader": "ComplementaryReimagined_r5.9.3.zip",
@@ -13,14 +13,21 @@
    "size": 34171,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/V8qsCwta/versions/xnXxitQi/ACE_mc26.2-5.0.1.jar",
-   "sha512": "f816dc0a160d642aca4fa6939d94f4e92f8c201ad2706cef80ff69eff631ceb365894a58ae3ed8d50c74a772bb58521ea9ff13791460124387562bba6a335ba2"
+   "sha512": "f816dc0a160d642aca4fa6939d94f4e92f8c201ad2706cef80ff69eff631ceb365894a58ae3ed8d50c74a772bb58521ea9ff13791460124387562bba6a335ba2",
+   "title": "Audaki Cart Engine (Faster Minecarts)",
+   "desc": "🤩 Fast carts! Minecart go zoom! Configurable Speed. Balanced for Vanilla/Survival. 100% glitch-free and compatible with all Redstone. Works high-speed with slopes/inclines/curves. Only vanilla track/carts needed. Can be added and removed at any time.",
+   "icon": "https://cdn.modrinth.com/data/V8qsCwta/26bf844d39237fc7ff65a51885a7a15c13992973_96.webp",
+   "page": "https://modrinth.com/project/audaki-cart-engine"
   },
   {
    "path": "mods/ActionsAndStuff-1_13-port3-26.2.jar",
    "sha1": "3b4fe6e010e09ecdd386ba32681a32482c7001e4",
    "size": 80936130,
    "kind": "mod",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/3b4fe6e010e09ecdd386ba32681a32482c7001e4"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/3b4fe6e010e09ecdd386ba32681a32482c7001e4",
+   "title": "Actions & Beyond",
+   "desc": "Actions & Beyond 1.13, ported from Minecraft 26.3 to 26.2 (26.2 compatibility layer: com.ans.compat).",
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/3b4fe6e010e09ecdd386ba32681a32482c7001e4.png"
   },
   {
    "path": "mods/AmbientSounds_FABRIC_v6.3.6_mc26.2.jar",
@@ -28,14 +35,21 @@
    "size": 84821411,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/fM515JnW/versions/jGlT0HRa/AmbientSounds_FABRIC_v6.3.6_mc26.2.jar",
-   "sha512": "02163deeee68e4d7b884dd99efa90220ab3197616edbd305a6fabb0bf9b0ac61c74af97d1fa534155a71034736df2daa3cd384d207c964c7b78205a16b168e06"
+   "sha512": "02163deeee68e4d7b884dd99efa90220ab3197616edbd305a6fabb0bf9b0ac61c74af97d1fa534155a71034736df2daa3cd384d207c964c7b78205a16b168e06",
+   "title": "AmbientSounds",
+   "desc": "#listentonature",
+   "icon": "https://cdn.modrinth.com/data/fM515JnW/9a8eca9c055ec1dd753a7209210fcb22a2d40ff7_96.webp",
+   "page": "https://modrinth.com/project/ambientsounds"
   },
   {
    "path": "mods/BetterBeacons-Fabric-26.2-2.1.1+26.2.jar",
    "sha1": "522eef1b4ce954e8470af0c2bbcfd4cca6ba295a",
    "size": 255045,
    "kind": "mod",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/522eef1b4ce954e8470af0c2bbcfd4cca6ba295a"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/522eef1b4ce954e8470af0c2bbcfd4cca6ba295a",
+   "title": "Better Beacons",
+   "desc": "New UI, new features and new advancements. Improves Minecraft's beacon.",
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/522eef1b4ce954e8470af0c2bbcfd4cca6ba295a.png"
   },
   {
    "path": "mods/BetterGrassify-1.8.7+fabric.26.2.jar",
@@ -43,7 +57,11 @@
    "size": 88858,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/m5T5xmUy/versions/r4yqxYQl/BetterGrassify-1.8.7%2Bfabric.26.2.jar",
-   "sha512": "7b70e796cea2ee57a6022108092517b6aa39d5a19b8da1de26685ae53b8fbb4717cd91ee1d232c54efa8e210ebe9b760d3dab79bf9a5fdb5ae75d97b461a1fab"
+   "sha512": "7b70e796cea2ee57a6022108092517b6aa39d5a19b8da1de26685ae53b8fbb4717cd91ee1d232c54efa8e210ebe9b760d3dab79bf9a5fdb5ae75d97b461a1fab",
+   "title": "BetterGrassify",
+   "desc": "Gamers can finally touch grass!?\n\nOptiFine's Fancy and Fast better grass implemented on Fabric and NeoForge!",
+   "icon": "https://cdn.modrinth.com/data/m5T5xmUy/a69f6abbc0c2007e7b630f55f797c505c23c11f5_96.webp",
+   "page": "https://modrinth.com/project/bettergrassify"
   },
   {
    "path": "mods/CameraOverhaul-v2.1.2-fabric+mc[26.2].jar",
@@ -51,14 +69,21 @@
    "size": 137245,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/gjQzjTnd/CameraOverhaul-v2.1.2-fabric%2Bmc%5B26.2%5D.jar",
-   "sha512": "a89bdf0f980e7ae0d032d4528baae9f1ff20d38b61ac286f56617cec4dcbd748787db53302b2d1f724efb367ba9150bad7e307893cfa2c83417e0d38458f0b8b"
+   "sha512": "a89bdf0f980e7ae0d032d4528baae9f1ff20d38b61ac286f56617cec4dcbd748787db53302b2d1f724efb367ba9150bad7e307893cfa2c83417e0d38458f0b8b",
+   "title": "Camera Overhaul",
+   "desc": "A mod that makes gameplay & movement more satisfying through the use of various camera rotations, and more!",
+   "icon": "https://cdn.modrinth.com/data/m0oRwcZx/bebf0a98167f737c643abe85382a7ec14d264cbf.png",
+   "page": "https://modrinth.com/project/cameraoverhaul"
   },
   {
    "path": "mods/CerbonsAPI-Fabric-26.2-1.5.0+26.2.jar",
    "sha1": "3ce966020800d35df4f517956e2c7a9043803f30",
    "size": 338953,
    "kind": "mod",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/3ce966020800d35df4f517956e2c7a9043803f30"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/3ce966020800d35df4f517956e2c7a9043803f30",
+   "title": "Cerbons API",
+   "desc": "API Library for CERBONS's minecraft mods.",
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/3ce966020800d35df4f517956e2c7a9043803f30.png"
   },
   {
    "path": "mods/Clumps-fabric-26.2-26.2.1.jar",
@@ -66,7 +91,11 @@
    "size": 19950,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/dEMopoOJ/Clumps-fabric-26.2-26.2.1.jar",
-   "sha512": "a57044f0c9a07b19cd38b85528fd6b3958600c3ed1568d8a7ce32a7a473570362861ef433be4f23b02a43c05d658e9a5a71f9218fbdb963ae76a1714a0439fbe"
+   "sha512": "a57044f0c9a07b19cd38b85528fd6b3958600c3ed1568d8a7ce32a7a473570362861ef433be4f23b02a43c05d658e9a5a71f9218fbdb963ae76a1714a0439fbe",
+   "title": "Clumps",
+   "desc": "Clumps XP orbs together to reduce lag",
+   "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+   "page": "https://modrinth.com/project/clumps"
   },
   {
    "path": "mods/ConfigManager-fabric-26.1_26.2-1.1.3.jar",
@@ -74,7 +103,11 @@
    "size": 88871,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/jlNms3Jp/versions/W4C08wBC/ConfigManager-fabric-26.1_26.2-1.1.3.jar",
-   "sha512": "bfa70defff2530780f0f0aa0de1845dc256d9cab244123e4847a6b24db1f812c47585ed1ddc80b2de91671aada421027b72d44e8b748e2a70ae405af54d94de0"
+   "sha512": "bfa70defff2530780f0f0aa0de1845dc256d9cab244123e4847a6b24db1f812c47585ed1ddc80b2de91671aada421027b72d44e8b748e2a70ae405af54d94de0",
+   "title": "Config Manager",
+   "desc": "Config Manager is a Minecraft mod that allows modpack developers to ship configuration files without messing with the user's preferences",
+   "icon": "https://cdn.modrinth.com/data/jlNms3Jp/bfeb8f1e34a74c5a8f340deaa0354fe3d443e6a8_96.webp",
+   "page": "https://modrinth.com/project/configmanager"
   },
   {
    "path": "mods/CrashAssistant-fabric-26.2-1.11.12.jar",
@@ -82,7 +115,11 @@
    "size": 3463625,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/i9RTpEjU/CrashAssistant-fabric-26.2-1.11.12.jar",
-   "sha512": "5fe5aecac07ffe523b131dc2712828d1a5d3e596996233c093b075df940f773ff533b90e1ad68f183e46392e9608e5620fca65425552132387ed21d394d2b202"
+   "sha512": "5fe5aecac07ffe523b131dc2712828d1a5d3e596996233c093b075df940f773ff533b90e1ad68f183e46392e9608e5620fca65425552132387ed21d394d2b202",
+   "title": "Crash Assistant",
+   "desc": "Shows a GUI after Minecraft crashes, immediately showing and analyzing all affected logs.",
+   "icon": "https://cdn.modrinth.com/data/ix1qq8Ux/0850872f4de156ee91a8b1d1f71615cb4615bfa4_96.webp",
+   "page": "https://modrinth.com/project/crash-assistant"
   },
   {
    "path": "mods/CreativeCore_FABRIC_v2.14.16_mc26.2.jar",
@@ -90,7 +127,11 @@
    "size": 1396350,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/SI6rsPDj/CreativeCore_FABRIC_v2.14.16_mc26.2.jar",
-   "sha512": "627a0821c5d833a5bc2fe8dee7c00ef67a6e6c69ddddeed5049c70883597956181778c30c143e1fcd201939c47b806de6a5aeee65b024342c0ff1a094db59a33"
+   "sha512": "627a0821c5d833a5bc2fe8dee7c00ef67a6e6c69ddddeed5049c70883597956181778c30c143e1fcd201939c47b806de6a5aeee65b024342c0ff1a094db59a33",
+   "title": "CreativeCore",
+   "desc": "A core mod",
+   "icon": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
+   "page": "https://modrinth.com/project/creativecore"
   },
   {
    "path": "mods/Discord-MC-Chat-3.0.0-beta.2.jar",
@@ -98,7 +139,11 @@
    "size": 13035225,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/D0sHdnXY/versions/c5iLOOdK/Discord-MC-Chat-3.0.0-beta.2.jar",
-   "sha512": "70b388c978743e96f0a7770c7fa6be5606d77d870e5c8b405d7427819127b6b0e8ed4dddc8b65368f4c01d022fdbe14dfbecdcf4761181dcd501b897478e08bd"
+   "sha512": "70b388c978743e96f0a7770c7fa6be5606d77d870e5c8b405d7427819127b6b0e8ed4dddc8b65368f4c01d022fdbe14dfbecdcf4761181dcd501b897478e08bd",
+   "title": "Discord MC Chat",
+   "desc": "Discord-MC-Chat (DMCC), formerly known as MC-Discord-Chat and MCDiscordChat (MCDC), is a practical and powerful Fabric and Quilt Minecraft <> Discord chat bridge inspired by BRForgers/DisFabric",
+   "icon": "https://cdn.modrinth.com/data/D0sHdnXY/icon.png",
+   "page": "https://modrinth.com/project/discord-mc-chat"
   },
   {
    "path": "mods/EuphoriaPatcher-1.10.5-r5.9.3-fabric.jar",
@@ -106,7 +151,11 @@
    "size": 4602936,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/YYczPGkW/EuphoriaPatcher-1.10.5-r5.9.3-fabric.jar",
-   "sha512": "683d3b1d4c123247b1b0745683c7788ed0b30daeeb30d2e7f8b4d66193c7c7a0d228813fe47d83138af381423e37a9377dd7fd2e0818803b1e380d30ec4ad2e6"
+   "sha512": "683d3b1d4c123247b1b0745683c7788ed0b30daeeb30d2e7f8b4d66193c7c7a0d228813fe47d83138af381423e37a9377dd7fd2e0818803b1e380d30ec4ad2e6",
+   "title": "Euphoria Patches",
+   "desc": "Euphoria Patches is an add-on for Complementary Shaders, extending it with more optional features and settings.",
+   "icon": "https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png",
+   "page": "https://modrinth.com/project/euphoria-patches"
   },
   {
    "path": "mods/ForgeConfigAPIPort-v26.2.1-mc26.2.x-Fabric.jar",
@@ -114,7 +163,11 @@
    "size": 609550,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/rSd3GiG8/ForgeConfigAPIPort-v26.2.1-mc26.2.x-Fabric.jar",
-   "sha512": "948b8d83de61a11aad2fc0bb0744a8b4848c9b2f0663c9aa015389d9560b3fa78518e609c44ec90278de0e159a92ebd721ccbdebb453aa455c353e5cd19413bf"
+   "sha512": "948b8d83de61a11aad2fc0bb0744a8b4848c9b2f0663c9aa015389d9560b3fa78518e609c44ec90278de0e159a92ebd721ccbdebb453aa455c353e5cd19413bf",
+   "title": "Forge Config API Port",
+   "desc": "NeoForge's & Forge's config systems provided to other modding ecosystems. Designed for a multiloader architecture.",
+   "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+   "page": "https://modrinth.com/project/forge-config-api-port"
   },
   {
    "path": "mods/FrozenLib-3.0-mc26.2-fabric.jar",
@@ -122,7 +175,11 @@
    "size": 2426777,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/9KawNmQc/versions/dAbWrFf4/FrozenLib-3.0-mc26.2-fabric.jar",
-   "sha512": "1eeca3d5b36689acb97f9d4ce22a584281a046a144e85d355e3907fbe53c8f7ffd642e6c65c9581dead1d2f7b43cf1644149d942a47c856cb9b923a57f72fe9d"
+   "sha512": "1eeca3d5b36689acb97f9d4ce22a584281a046a144e85d355e3907fbe53c8f7ffd642e6c65c9581dead1d2f7b43cf1644149d942a47c856cb9b923a57f72fe9d",
+   "title": "FrozenLib",
+   "desc": "A library for FrozenBlock's mods.",
+   "icon": "https://cdn.modrinth.com/data/9KawNmQc/icon.png",
+   "page": "https://modrinth.com/project/frozenlib"
   },
   {
    "path": "mods/GlitchCore-fabric-26.2-26.2.0.0.0.jar",
@@ -130,7 +187,11 @@
    "size": 334860,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/SDUCBYRU/GlitchCore-fabric-26.2-26.2.0.0.0.jar",
-   "sha512": "b3c7a07bd6b2b636e125b0d6541d6cb9b3c6f94d8032a50b021a4e95d6d8d0147c57fb4a378e12d0d009b7ea854991710407703efe9207af91cd3d586e50f470"
+   "sha512": "b3c7a07bd6b2b636e125b0d6541d6cb9b3c6f94d8032a50b021a4e95d6d8d0147c57fb4a378e12d0d009b7ea854991710407703efe9207af91cd3d586e50f470",
+   "title": "GlitchCore",
+   "desc": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
+   "icon": "https://cdn.modrinth.com/data/s3dmwKy5/76dd9e7bc737a02b723730ab34f536ab43936980.png",
+   "page": "https://modrinth.com/project/glitchcore"
   },
   {
    "path": "mods/ImmediatelyFast-Fabric-1.16.4+26.2.jar",
@@ -138,7 +199,11 @@
    "size": 98633,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/vkW9vHhp/ImmediatelyFast-Fabric-1.16.4%2B26.2.jar",
-   "sha512": "b8b375e6d47acd6051fc7110065d0a18b59db584eb68699652ced212ea0a9b2b9a78d2f791f641ab3547e0ca56b51e0af7c60c1164b4d38910d9aa94e45241c0"
+   "sha512": "b8b375e6d47acd6051fc7110065d0a18b59db584eb68699652ced212ea0a9b2b9a78d2f791f641ab3547e0ca56b51e0af7c60c1164b4d38910d9aa94e45241c0",
+   "title": "ImmediatelyFast",
+   "desc": "Speed up immediate mode rendering in Minecraft",
+   "icon": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp",
+   "page": "https://modrinth.com/project/immediatelyfast"
   },
   {
    "path": "mods/InventoryProfilesNext-fabric-26.2-2.3.8.jar",
@@ -146,7 +211,11 @@
    "size": 1485253,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/O7RBXm3n/versions/oQFRysLk/InventoryProfilesNext-fabric-26.2-2.3.8.jar",
-   "sha512": "70a69de47d4fbba7a18e5a681e33ce08941393e5c3afbe02f6a4cd47ada0207177e25a5cf3f2f98bbcfc7943e3f78fcf527b5b714fc70e36af393a4ed9105121"
+   "sha512": "70a69de47d4fbba7a18e5a681e33ce08941393e5c3afbe02f6a4cd47ada0207177e25a5cf3f2f98bbcfc7943e3f78fcf527b5b714fc70e36af393a4ed9105121",
+   "title": "Inventory Profiles Next",
+   "desc": "Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.",
+   "icon": "https://cdn.modrinth.com/data/O7RBXm3n/04cdecd37b4c7409f70d36fcdc85722ebf14aab8_96.webp",
+   "page": "https://modrinth.com/project/inventory-profiles-next"
   },
   {
    "path": "mods/Ixeris-4.6.5+26.2-fabric.jar",
@@ -154,14 +223,21 @@
    "size": 761542,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/9MSHd6Gs/Ixeris-4.6.5%2B26.2-fabric.jar",
-   "sha512": "9bed81365f7677fc7e91219823f7dad1b352f1200bc34e2035b3adb808d5a92d53de8028219f4f98f962107ef05be26db5e537f4d98602dba8afcae20c1910b9"
+   "sha512": "9bed81365f7677fc7e91219823f7dad1b352f1200bc34e2035b3adb808d5a92d53de8028219f4f98f962107ef05be26db5e537f4d98602dba8afcae20c1910b9",
+   "title": "Ixeris",
+   "desc": "Buffered raw input and threaded event polling",
+   "icon": "https://cdn.modrinth.com/data/p8RJPJIC/4ca312df105cb246a91f5b782bfd863930d8888f_96.webp",
+   "page": "https://modrinth.com/project/ixeris"
   },
   {
    "path": "mods/MAA-fabric-26.2-5.2.1.jar",
    "sha1": "d8bb4baf462685e3aab95d7525a6a03ee6b2233a",
    "size": 328939,
    "kind": "mod",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/d8bb4baf462685e3aab95d7525a6a03ee6b2233a"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/d8bb4baf462685e3aab95d7525a6a03ee6b2233a",
+   "title": "MaceAttackAssistance-fabric-26.2",
+   "desc": "",
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/d8bb4baf462685e3aab95d7525a6a03ee6b2233a.png"
   },
   {
    "path": "mods/MouseTweaks-fabric-mc26.2-2.31.jar",
@@ -169,7 +245,11 @@
    "size": 75872,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/jOiTBIaB/MouseTweaks-fabric-mc26.2-2.31.jar",
-   "sha512": "bc77723465dc4aef7a3a8fa2fea3641df1e6ba7cc8a2d86cd2659ef65ca661f6a763d3997fdaed1f8ff6c78a4c6061f8074160ca3162a29021735779a6c55e46"
+   "sha512": "bc77723465dc4aef7a3a8fa2fea3641df1e6ba7cc8a2d86cd2659ef65ca661f6a763d3997fdaed1f8ff6c78a4c6061f8074160ca3162a29021735779a6c55e46",
+   "title": "Mouse Tweaks",
+   "desc": "Enhances inventory management by adding various functions to the mouse buttons. ",
+   "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+   "page": "https://modrinth.com/project/mouse-tweaks"
   },
   {
    "path": "mods/NoChatReports-FABRIC-26.2-v2.20.2.jar",
@@ -177,7 +257,11 @@
    "size": 239602,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/aDbxaVTi/NoChatReports-FABRIC-26.2-v2.20.2.jar",
-   "sha512": "aa14fa2d1cc94803f4c965fd817a945823037237bd7a1fea9dc9a0c6427084d25b8d9273da76bc132fe68794d2be8b91540bfff1309125aea37820c12bff0268"
+   "sha512": "aa14fa2d1cc94803f4c965fd817a945823037237bd7a1fea9dc9a0c6427084d25b8d9273da76bc132fe68794d2be8b91540bfff1309125aea37820c12bff0268",
+   "title": "No Chat Reports",
+   "desc": "Makes chat unreportable (where possible)",
+   "icon": "https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png",
+   "page": "https://modrinth.com/project/no-chat-reports"
   },
   {
    "path": "mods/animatica-0.6.3+26.2.jar",
@@ -185,7 +269,11 @@
    "size": 117443,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/xEyZuswh/versions/SjuTFuhz/animatica-0.6.3%2B26.2.jar",
-   "sha512": "318b29f83accee30547e027aa333fa6f31850ba959e662c635237290bbe8a04b0b47c99666f534cbcdb485d5d8bf9cb0dd189af4b9841ed89987c49cf3f6bb19"
+   "sha512": "318b29f83accee30547e027aa333fa6f31850ba959e662c635237290bbe8a04b0b47c99666f534cbcdb485d5d8bf9cb0dd189af4b9841ed89987c49cf3f6bb19",
+   "title": "Animatica Refabricated",
+   "desc": "A fork of Animatica implementing the OptiFine/MCPatcher animated texture format.",
+   "icon": "https://cdn.modrinth.com/data/xEyZuswh/7f2b47384ecac893a320f6863b18cbe69d7852ee_96.webp",
+   "page": "https://modrinth.com/project/animaticarefabricated"
   },
   {
    "path": "mods/appleskin-fabric-mc26.2-3.0.10.jar",
@@ -193,7 +281,11 @@
    "size": 181627,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uo5bAN1Y/appleskin-fabric-mc26.2-3.0.10.jar",
-   "sha512": "ddf31d8fe239f66760632606221a9ea55d31907a9f7f8667331929cad348457ec2199cb90d410ee1a06e36bafc01a3bf152a06fd3c9b9e46f50841240875832b"
+   "sha512": "ddf31d8fe239f66760632606221a9ea55d31907a9f7f8667331929cad348457ec2199cb90d410ee1a06e36bafc01a3bf152a06fd3c9b9e46f50841240875832b",
+   "title": "AppleSkin",
+   "desc": "Food/hunger-related HUD improvements",
+   "icon": "https://cdn.modrinth.com/data/EsAfCjCV/icon.png",
+   "page": "https://modrinth.com/project/appleskin"
   },
   {
    "path": "mods/armored-elytra-1.15.1.jar",
@@ -201,7 +293,11 @@
    "size": 41130,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/AuFCCYMx/versions/ogOWP4Bv/armored-elytra-1.15.1.jar",
-   "sha512": "5f25d00a28089276c53b89c7bca7e73678e361437f10288e7ef82fbbf047572bb3b1c9ee86764b8ffc63669bcfa10cb1aac0b7653ac12c1bb4801af1339c03b2"
+   "sha512": "5f25d00a28089276c53b89c7bca7e73678e361437f10288e7ef82fbbf047572bb3b1c9ee86764b8ffc63669bcfa10cb1aac0b7653ac12c1bb4801af1339c03b2",
+   "title": "Armored Elytra",
+   "desc": "All in one elytra and chestplate combiner mod for fabric.",
+   "icon": "https://cdn.modrinth.com/data/AuFCCYMx/eb028d2db6143709804cd11d0ebe1f1adf52f1c1.png",
+   "page": "https://modrinth.com/project/elytra-armor"
   },
   {
    "path": "mods/autoclicker-fabric-26.2.0.1.jar",
@@ -209,7 +305,11 @@
    "size": 54226,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/r8axuw4u/versions/rVtlxLRH/autoclicker-fabric-26.2.0.1.jar",
-   "sha512": "1722e6f1a4950de193facd927469947ae075e15bde8ad5d87a735f97b9bc7aa3bee2f0e97148d24460ad5637abb8dce7c21bb91785bde65aa766b3634afee1f9"
+   "sha512": "1722e6f1a4950de193facd927469947ae075e15bde8ad5d87a735f97b9bc7aa3bee2f0e97148d24460ad5637abb8dce7c21bb91785bde65aa766b3634afee1f9",
+   "title": "Auto Clicker",
+   "desc": "Relatively complete auto clicker for Minecraft that avoid abusing game mechanics and prefers vanilla like interactions",
+   "icon": "https://cdn.modrinth.com/data/r8axuw4u/879070220f9fa6696b919766875d93c785651a3b_96.webp",
+   "page": "https://modrinth.com/project/auto-clicker"
   },
   {
    "path": "mods/bbe-fabric-1.3.8-beta.1+mc26.2.jar",
@@ -217,7 +317,11 @@
    "size": 206826,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/Sr2VjbpG/bbe-fabric-1.3.8-beta.1%2Bmc26.2.jar",
-   "sha512": "c8b41ee9b3eac297d4e699cfb9b042bbc5895cc9e8fca2c1998743e4a59503ac079b5694704337a1d296e5ac3d418220649d6a50a740b15f21559eb7727b257c"
+   "sha512": "c8b41ee9b3eac297d4e699cfb9b042bbc5895cc9e8fca2c1998743e4a59503ac079b5694704337a1d296e5ac3d418220649d6a50a740b15f21559eb7727b257c",
+   "title": "Better Block Entities",
+   "desc": "A Minecraft optimization mod for Fabric-Sodium that improves framerates by improving block entity rendering via a hybrid renderer",
+   "icon": "https://cdn.modrinth.com/data/ONZm0H7Y/5ff4f3ad6948a0bf185f641c407878932bae3dcf.png",
+   "page": "https://modrinth.com/project/better-block-entities"
   },
   {
    "path": "mods/betterbeaconplacement-26.2.0-3.6.jar",
@@ -225,7 +329,11 @@
    "size": 49781,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/GOKA9KZY/versions/ajVNjLez/betterbeaconplacement-26.2.0-3.6.jar",
-   "sha512": "02cc99800e132ed9c9c5012ec1e04579849e9a982c35239ce6ce4b62c7aa1107a78391da29cc8ab112330dc3dfa611de517c92e067fd046604e0dadd61857577"
+   "sha512": "02cc99800e132ed9c9c5012ec1e04579849e9a982c35239ce6ce4b62c7aa1107a78391da29cc8ab112330dc3dfa611de517c92e067fd046604e0dadd61857577",
+   "title": "Better Beacon Placement",
+   "desc": "✔️ Easily place beacon bases by right-clicking the beacons with mineral blocks.",
+   "icon": "https://cdn.modrinth.com/data/GOKA9KZY/6c4fe0b8f6b498fb0a7f3090b60dabb2494cd886.gif",
+   "page": "https://modrinth.com/project/better-beacon-placement"
   },
   {
    "path": "mods/bettermounthud-1.3.1.jar",
@@ -233,7 +341,11 @@
    "size": 20780,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/kqJFAPU9/versions/M3Fe5t0L/bettermounthud-1.3.1.jar",
-   "sha512": "c7fff6ddc463178f7154d433a9dfe21443732d1f70f450a5e03860f631adb2f6a445d72fb59ac017f014add4881edf59d9960e9163d6d497d117bd16a8ae5295"
+   "sha512": "c7fff6ddc463178f7154d433a9dfe21443732d1f70f450a5e03860f631adb2f6a445d72fb59ac017f014add4881edf59d9960e9163d6d497d117bd16a8ae5295",
+   "title": "Better Mount HUD",
+   "desc": "Improves the ingame HUD while riding a mount",
+   "icon": "https://cdn.modrinth.com/data/kqJFAPU9/2347cd97d4d4a5f87842dccebd8eba211d77d37a_96.webp",
+   "page": "https://modrinth.com/project/better-mount-hud"
   },
   {
    "path": "mods/blur-fabric-6.3.1+26.2.jar",
@@ -241,7 +353,11 @@
    "size": 210089,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/NK39zBp2/versions/gDZKYlR7/blur-fabric-6.3.1%2B26.2.jar",
-   "sha512": "70eb925878f030901efc4aaa7212ed87f411bc4c7b25021c313724f5fddafc220c83383b68389d428be19ee01016cd17d8686ca7978fba8b769a43e5acd5643c"
+   "sha512": "70eb925878f030901efc4aaa7212ed87f411bc4c7b25021c313724f5fddafc220c83383b68389d428be19ee01016cd17d8686ca7978fba8b769a43e5acd5643c",
+   "title": "Blur+",
+   "desc": "Spices up the boring vanilla blur effect – featuring animations, colors and lots of customizability!",
+   "icon": "https://cdn.modrinth.com/data/NK39zBp2/1bb976c95042f20f26e27e6c4eb9e359e45d5002.webp",
+   "page": "https://modrinth.com/project/blur-plus"
   },
   {
    "path": "mods/bobby-5.2.15+mc26.2.jar",
@@ -249,7 +365,11 @@
    "size": 867357,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/M08ruV16/versions/KLiFVFju/bobby-5.2.15%2Bmc26.2.jar",
-   "sha512": "25261b02b2db7f969de5c7013b7e223508a9e6005d61f287911af30c0fecd06c40df1e3cb4d6f7b714093f6b8ecffb5dfba25726c370ef3a0a74dcebf7711631"
+   "sha512": "25261b02b2db7f969de5c7013b7e223508a9e6005d61f287911af30c0fecd06c40df1e3cb4d6f7b714093f6b8ecffb5dfba25726c370ef3a0a74dcebf7711631",
+   "title": "Bobby",
+   "desc": "Allows for render distances greater than the server's view-distance",
+   "icon": "https://cdn.modrinth.com/data/M08ruV16/icon.png",
+   "page": "https://modrinth.com/project/bobby"
   },
   {
    "path": "mods/c2me-fabric-mc26.2-0.4.2-alpha.0.52.jar",
@@ -257,7 +377,11 @@
    "size": 3842500,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/LmKTn6Yc/c2me-fabric-mc26.2-0.4.2-alpha.0.52.jar",
-   "sha512": "76a7c52ea9b22295c15d02be7f1ca4b68fc67368465f1bd3cffb47cd36bf3bf6b9dd925bca02ccb2c7cb2c26df1235538d98ddbac43f85985c39fd183c9f3468"
+   "sha512": "76a7c52ea9b22295c15d02be7f1ca4b68fc67368465f1bd3cffb47cd36bf3bf6b9dd925bca02ccb2c7cb2c26df1235538d98ddbac43f85985c39fd183c9f3468",
+   "title": "Concurrent Chunk Management Engine (Fabric)",
+   "desc": "A Fabric mod designed to improve the chunk performance of Minecraft.",
+   "icon": "https://cdn.modrinth.com/data/VSNURh3q/3c2ce471054466712a44c8758a03e03bb868f93b_96.webp",
+   "page": "https://modrinth.com/project/c2me-fabric"
   },
   {
    "path": "mods/cape-provider-5.5.0.jar",
@@ -265,7 +389,11 @@
    "size": 204240,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/orXAsira/versions/molTCsgf/cape-provider-5.5.0.jar",
-   "sha512": "6642599a83e3238515677d1546df55b75e2cd09ab21dbc36bb7b3e73eb0af49e61e3de32c7a8648200cb04557f1886350b1a4a62d56eabaac2ec302fda72a5e0"
+   "sha512": "6642599a83e3238515677d1546df55b75e2cd09ab21dbc36bb7b3e73eb0af49e61e3de32c7a8648200cb04557f1886350b1a4a62d56eabaac2ec302fda72a5e0",
+   "title": "Cape Provider",
+   "desc": "Provides you with capes!\n\nYou can choose from various providers or add your own",
+   "icon": "https://cdn.modrinth.com/data/orXAsira/848e384494a5e9a5cb60c343b7c65dcfc973a669.png",
+   "page": "https://modrinth.com/project/cape-provider"
   },
   {
    "path": "mods/cardinal-components-api-8.0.1.jar",
@@ -273,7 +401,11 @@
    "size": 237909,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/K01OU20C/versions/d78LiKJ8/cardinal-components-api-8.0.1.jar",
-   "sha512": "6c3507d9b2de856cf5ecb428c8cc038cfdfcf3f0756a2370dae3f6d6204d5315d5afbcf8b2c8fb5bb03a35d70a6401cb53574beb3b2ce52560b0b254d3c346c4"
+   "sha512": "6c3507d9b2de856cf5ecb428c8cc038cfdfcf3f0756a2370dae3f6d6204d5315d5afbcf8b2c8fb5bb03a35d70a6401cb53574beb3b2ce52560b0b254d3c346c4",
+   "title": "Cardinal Components API",
+   "desc": "A data attachment API that is easy, modular, and extremely fast.",
+   "icon": "https://cdn.modrinth.com/data/K01OU20C/c95792db39092b68abb6266237382281d441ad9d.webp",
+   "page": "https://modrinth.com/project/cardinal-components-api"
   },
   {
    "path": "mods/chat_heads-1.3.0-fabric-26.1.jar",
@@ -281,7 +413,11 @@
    "size": 96696,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/PJEyme1x/chat_heads-1.3.0-fabric-26.1.jar",
-   "sha512": "df46ba29901787839cf28fec90fd00dea178e25efcd69f74d0a78aeb5e5769f3ec4f59fa3530b08e02be70be53c7d632a38283d4489b7a4c0e6ab6e32d5fe05d"
+   "sha512": "df46ba29901787839cf28fec90fd00dea178e25efcd69f74d0a78aeb5e5769f3ec4f59fa3530b08e02be70be53c7d632a38283d4489b7a4c0e6ab6e32d5fe05d",
+   "title": "Chat Heads",
+   "desc": "See who you're chatting with!",
+   "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+   "page": "https://modrinth.com/project/chat-heads"
   },
   {
    "path": "mods/chatanimation-fabric-1.3.3+mc26.2.jar",
@@ -289,7 +425,11 @@
    "size": 431859,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/iVqHDScp/chatanimation-fabric-1.3.3%2Bmc26.2.jar",
-   "sha512": "861dac0a10219d5bb1462e917860c2f31bcf34c8987d0d72b0b55a508492ba6a85dfd447842cdbd39fde7463cb2c97ee5749395f410bd55d8d1c92c6d105570f"
+   "sha512": "861dac0a10219d5bb1462e917860c2f31bcf34c8987d0d72b0b55a508492ba6a85dfd447842cdbd39fde7463cb2c97ee5749395f410bd55d8d1c92c6d105570f",
+   "title": "Chat Animation [Smooth Chat]",
+   "desc": "Makes chat messages appear with a smooth animation.",
+   "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+   "page": "https://modrinth.com/project/chatanimation"
   },
   {
    "path": "mods/cloth-config-26.2.155.jar",
@@ -297,7 +437,11 @@
    "size": 1135186,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/Nv3xnWXd/cloth-config-26.2.155.jar",
-   "sha512": "37b1e402f0df5a383656e21a38ee18cdd15cb4ba3fb62fbeba82ef4b959a4479fc32718ac0d9d154a7d9104c5f7315bfa67dbeced0b8ff240b8039d4848d5df1"
+   "sha512": "37b1e402f0df5a383656e21a38ee18cdd15cb4ba3fb62fbeba82ef4b959a4479fc32718ac0d9d154a7d9104c5f7315bfa67dbeced0b8ff240b8039d4848d5df1",
+   "title": "Cloth Config API",
+   "desc": "Configuration Library for Minecraft Mods",
+   "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+   "page": "https://modrinth.com/project/cloth-config"
   },
   {
    "path": "mods/collective-26.2.0-8.40.jar",
@@ -305,7 +449,11 @@
    "size": 1081485,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/k9G2Omhm/collective-26.2.0-8.40.jar",
-   "sha512": "1c35fa28b2ec42cc130c578ad9bb1f320477d881816044a4ba28429ec633c8bd6725fd1378a8ae41b88337ab43aff174d55db0468ed23c5cd16cca776d001c93"
+   "sha512": "1c35fa28b2ec42cc130c578ad9bb1f320477d881816044a4ba28429ec633c8bd6725fd1378a8ae41b88337ab43aff174d55db0468ed23c5cd16cca776d001c93",
+   "title": "Collective",
+   "desc": "🎓 Collective is a shared library with common code for all of Serilum's mods.",
+   "icon": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
+   "page": "https://modrinth.com/project/collective"
   },
   {
    "path": "mods/continuity-3.0.1+26.2.jar",
@@ -313,7 +461,11 @@
    "size": 1040013,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/1IjD5062/versions/mgUN5Xz2/continuity-3.0.1%2B26.2.jar",
-   "sha512": "3436b39fcdddce87f8eda0f35095067477636df2667195df3cb8eae2d002d3ff8ac44de97332668ee50e13ad91be5c532cbc6121878f1e6c904c98c1c9c67c0b"
+   "sha512": "3436b39fcdddce87f8eda0f35095067477636df2667195df3cb8eae2d002d3ff8ac44de97332668ee50e13ad91be5c532cbc6121878f1e6c904c98c1c9c67c0b",
+   "title": "Continuity",
+   "desc": "A Minecraft mod that allows for efficient connected textures",
+   "icon": "https://cdn.modrinth.com/data/1IjD5062/icon.png",
+   "page": "https://modrinth.com/project/continuity"
   },
   {
    "path": "mods/controlify-3.5.0+mc26.2-universal.jar",
@@ -321,7 +473,11 @@
    "size": 6418760,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/DOUdJVEm/versions/9ePC9FQ4/controlify-3.5.0%2Bmc26.2-universal.jar",
-   "sha512": "dd42c0a3ecd2a61c1269cd14d5789bdcde480cc2b57495b3b5217fdae0fbf7dc4b305c0d480011d77d3a4b6e0cd0c3ac37495e3e365ece157654c90d90533fac"
+   "sha512": "dd42c0a3ecd2a61c1269cd14d5789bdcde480cc2b57495b3b5217fdae0fbf7dc4b305c0d480011d77d3a4b6e0cd0c3ac37495e3e365ece157654c90d90533fac",
+   "title": "Controlify (Controller support)",
+   "desc": "Adds the best controller support to Minecraft Java edition!",
+   "icon": "https://cdn.modrinth.com/data/DOUdJVEm/5a6c126c4c761ba3e8e9d3ef09a68e16ff60ff22_96.webp",
+   "page": "https://modrinth.com/project/controlify"
   },
   {
    "path": "mods/cwb-4.1.0+26.2.jar",
@@ -329,7 +485,11 @@
    "size": 91405,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/Zn8JbMkF/cwb-4.1.0%2B26.2.jar",
-   "sha512": "b63b07080cb6ff69f52afb1e33fc1664b25b04bcda54b482ca76d50851de76491238b4e6e4adaca5ed478dc67ea26ade69908aea268a75aae9d3f62d3cff19eb"
+   "sha512": "b63b07080cb6ff69f52afb1e33fc1664b25b04bcda54b482ca76d50851de76491238b4e6e4adaca5ed478dc67ea26ade69908aea268a75aae9d3f62d3cff19eb",
+   "title": "Cubes Without Borders",
+   "desc": "Allows you to play Minecraft in a borderless fullscreen window.",
+   "icon": "https://cdn.modrinth.com/data/ETlrkaYF/6c1711b4b788b5f25cc1e99ed8805aea94d9e167_96.webp",
+   "page": "https://modrinth.com/project/cubes-without-borders"
   },
   {
    "path": "mods/debugify-26.2.0.0.jar",
@@ -337,7 +497,11 @@
    "size": 368634,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/V2I3yC58/debugify-26.2.0.0.jar",
-   "sha512": "41999eeff94c6a69810d65571bb09cb49a6c29a1e134f49fe31fe826e41f7a6cf7997350fb0d175270fe10c81e5e6433738562f8a22a57725a6f76544414e396"
+   "sha512": "41999eeff94c6a69810d65571bb09cb49a6c29a1e134f49fe31fe826e41f7a6cf7997350fb0d175270fe10c81e5e6433738562f8a22a57725a6f76544414e396",
+   "title": "Debugify",
+   "desc": "Fixes Minecraft bugs found on the bug tracker",
+   "icon": "https://cdn.modrinth.com/data/QwxR6Gcd/d16ec025a7f2d9908248bb4d1477e3e624a2f17f_96.webp",
+   "page": "https://modrinth.com/project/debugify"
   },
   {
    "path": "mods/dynamic-fps-3.11.9+minecraft-26.2.0-fabric.jar",
@@ -345,7 +509,11 @@
    "size": 188740,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/pC2JjFw1/dynamic-fps-3.11.9%2Bminecraft-26.2.0-fabric.jar",
-   "sha512": "79b13548d7e9de9abfa23e062724a885e5341f371c500d6570056ecea7db00c2f7ace5a7288179ad8baec575b4aa992b91dccbc940c584cb5cddf0bc7aeb892f"
+   "sha512": "79b13548d7e9de9abfa23e062724a885e5341f371c500d6570056ecea7db00c2f7ace5a7288179ad8baec575b4aa992b91dccbc940c584cb5cddf0bc7aeb892f",
+   "title": "Dynamic FPS",
+   "desc": "Reduce resource usage while Minecraft is in the background, idle, or on battery.",
+   "icon": "https://cdn.modrinth.com/data/LQ3K71Q1/5056368d0d87c1a9f3efead0cb48ab39a4ea87bf_96.webp",
+   "page": "https://modrinth.com/project/dynamic-fps"
   },
   {
    "path": "mods/e4mc-fabric-6.2.1-modern.jar",
@@ -353,7 +521,11 @@
    "size": 661759,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/qANg5Jrr/versions/6jk4EtFt/e4mc-fabric-6.2.1-modern.jar",
-   "sha512": "cb2d6cca1d51400fcb90eba3db23cb2a9d33ff8b899dec69ee33ddf51a1f3b4eaf7b119db5cfa485108c5ca55c96649ed3f83c6badb8e6280b9636c0383605ed"
+   "sha512": "cb2d6cca1d51400fcb90eba3db23cb2a9d33ff8b899dec69ee33ddf51a1f3b4eaf7b119db5cfa485108c5ca55c96649ed3f83c6badb8e6280b9636c0383605ed",
+   "title": "e4mc",
+   "desc": "Open a LAN server to anyone, anywhere, anytime.",
+   "icon": "https://cdn.modrinth.com/data/qANg5Jrr/b2a7b56dadf51d104bfb315e5e8241515e346fae_96.webp",
+   "page": "https://modrinth.com/project/e4mc"
   },
   {
    "path": "mods/entity_model_features-3.3.5-26.2-fabric.jar",
@@ -361,7 +533,11 @@
    "size": 640040,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/p8M0c1vN/entity_model_features-3.3.5-26.2-fabric.jar",
-   "sha512": "ee598e0703cb15166ed35f93e2d19e69d5bee160721c50ccde2001afecee24470744bd2efe9125e908211e58f60a54074e915f2b726cb6ee70dc3e98f4698c7b"
+   "sha512": "ee598e0703cb15166ed35f93e2d19e69d5bee160721c50ccde2001afecee24470744bd2efe9125e908211e58f60a54074e915f2b726cb6ee70dc3e98f4698c7b",
+   "title": "[EMF] Entity Model Features",
+   "desc": "EMF is an, OptiFine format, Custom Entity Model replacement mod available for Fabric and Forge.",
+   "icon": "https://cdn.modrinth.com/data/4I1XuqiY/6e5bbd0d06b1741bfdab6c0cfab6de8fdaf0064c_96.webp",
+   "page": "https://modrinth.com/project/entity-model-features"
   },
   {
    "path": "mods/entity_texture_features-7.2.1-26.2-fabric.jar",
@@ -369,7 +545,11 @@
    "size": 770241,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/5wNzCsUb/entity_texture_features-7.2.1-26.2-fabric.jar",
-   "sha512": "4e0529deddde31241ccb9edce4b6d1213c93a45a07b30af736a2a4af298d36df5942c2518175e36425939cbac6aeb359288151dd86f5a0aec4a8bb65cba0a574"
+   "sha512": "4e0529deddde31241ccb9edce4b6d1213c93a45a07b30af736a2a4af298d36df5942c2518175e36425939cbac6aeb359288151dd86f5a0aec4a8bb65cba0a574",
+   "title": "[ETF] Entity Texture Features",
+   "desc": "Emissive, Random & Custom texture support for entities in resourcepacks just like Optifine but for Fabric",
+   "icon": "https://cdn.modrinth.com/data/BVzZfTc1/af683d206d50b05258d865b0d6e4aa2f2cee12f2_96.webp",
+   "page": "https://modrinth.com/project/entitytexturefeatures"
   },
   {
    "path": "mods/entityculling-fabric-1.10.5-mc26.2.jar",
@@ -377,7 +557,11 @@
    "size": 1583775,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/iiF6U3Ne/entityculling-fabric-1.10.5-mc26.2.jar",
-   "sha512": "338813c344a2d924abbaaf249da2b52f5e162bd92407f3099c6ff1bce1c1efecde9df80efcc7b4de3b3a0044cc5735b96594b04da4594bb26793459fc6c960a6"
+   "sha512": "338813c344a2d924abbaaf249da2b52f5e162bd92407f3099c6ff1bce1c1efecde9df80efcc7b4de3b3a0044cc5735b96594b04da4594bb26793459fc6c960a6",
+   "title": "Entity Culling",
+   "desc": "Using async path-tracing to hide Block-/Entities that are not visible",
+   "icon": "https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp",
+   "page": "https://modrinth.com/project/entityculling"
   },
   {
    "path": "mods/fabric-api-0.161.0+26.2.jar",
@@ -385,7 +569,11 @@
    "size": 2566123,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar",
-   "sha512": "2502fa5ade78e9a120b3747bc1a9a2167d6671743bea45bf115d3174c94121aeda87c549446d1a604a9c11fb828de17a551e3514ce42f3e93069dd14bdaee55b"
+   "sha512": "2502fa5ade78e9a120b3747bc1a9a2167d6671743bea45bf115d3174c94121aeda87c549446d1a604a9c11fb828de17a551e3514ce42f3e93069dd14bdaee55b",
+   "title": "Fabric API",
+   "desc": "Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain.",
+   "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+   "page": "https://modrinth.com/project/fabric-api"
   },
   {
    "path": "mods/fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar",
@@ -393,7 +581,11 @@
    "size": 8142858,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/eRRZzGMc/fabric-language-kotlin-1.14.1%2Bkotlin.2.4.20.jar",
-   "sha512": "91404f87774466ce8604aafea791d8cc97b603bc310dce17c8188f94f7783cca6dc14fc726ce871ca317bfe9033c199d8d858d51284106a00754e952147703b8"
+   "sha512": "91404f87774466ce8604aafea791d8cc97b603bc310dce17c8188f94f7783cca6dc14fc726ce871ca317bfe9033c199d8d858d51284106a00754e952147703b8",
+   "title": "Fabric Language Kotlin",
+   "desc": "This is a mod that enables usage of the Kotlin programming language for Fabric mods.",
+   "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+   "page": "https://modrinth.com/project/fabric-language-kotlin"
   },
   {
    "path": "mods/fallingleaves-2.0.7+26.1.jar",
@@ -401,7 +593,11 @@
    "size": 182516,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/JYRSvzQW/fallingleaves-2.0.7%2B26.1.jar",
-   "sha512": "59be059bb0a1c3b60ec244368bd4c092d8877ffaeb9eaf20af1b97ea4f8519d33aaeae8e5c6baaf19ab92d3b75d838b865ce249ead43e46ac29de9bf6a698b69"
+   "sha512": "59be059bb0a1c3b60ec244368bd4c092d8877ffaeb9eaf20af1b97ea4f8519d33aaeae8e5c6baaf19ab92d3b75d838b865ce249ead43e46ac29de9bf6a698b69",
+   "title": "Falling Leaves",
+   "desc": "Adds a neat little particle effect to leaf blocks",
+   "icon": "https://cdn.modrinth.com/data/WhbRG4iK/58f5b66cb54787d9c25228d667f61144371c3867_96.webp",
+   "page": "https://modrinth.com/project/fallingleaves"
   },
   {
    "path": "mods/fastquit-3.1.5+mc26.2.jar",
@@ -409,7 +605,11 @@
    "size": 63310,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/x1hIzbuY/versions/ZZ5dfboC/fastquit-3.1.5%2Bmc26.2.jar",
-   "sha512": "cb6e3547e3fd3c6df75cfa8bf948ded35e4ed7ccb81c401184c4f02c4b0694a141c673b238605e8719b4b48d2ba90616a3b921344cde2d68b58da3e33edca477"
+   "sha512": "cb6e3547e3fd3c6df75cfa8bf948ded35e4ed7ccb81c401184c4f02c4b0694a141c673b238605e8719b4b48d2ba90616a3b921344cde2d68b58da3e33edca477",
+   "title": "FastQuit",
+   "desc": "Lets you return to the Title Screen early while your world is still saving in the background!",
+   "icon": "https://cdn.modrinth.com/data/x1hIzbuY/930154d1ed3e855079c5f6ee63faeb9bcbe87cfd_96.webp",
+   "page": "https://modrinth.com/project/fastquit"
   },
   {
    "path": "mods/ferritecore-9.0.0-fabric.jar",
@@ -417,14 +617,21 @@
    "size": 72677,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
-   "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584"
+   "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+   "title": "FerriteCore",
+   "desc": "Memory usage optimizations",
+   "icon": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
+   "page": "https://modrinth.com/project/ferrite-core"
   },
   {
    "path": "mods/framework-fabric-26.2-0.13.26.jar",
    "sha1": "e11e02bf58b3e8daa930f0936109198735fe92d4",
    "size": 1804448,
    "kind": "mod",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/e11e02bf58b3e8daa930f0936109198735fe92d4"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/e11e02bf58b3e8daa930f0936109198735fe92d4",
+   "title": "Framework",
+   "desc": "A library providing powerful utilities for developers",
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/e11e02bf58b3e8daa930f0936109198735fe92d4.png"
   },
   {
    "path": "mods/freecam-fabric-1.6.1+mc26.2.jar",
@@ -432,7 +639,11 @@
    "size": 2010178,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/XeEZ3fK2/versions/WgprcQku/freecam-fabric-1.6.1%2Bmc26.2.jar",
-   "sha512": "6cecbbfd501c6d12b1a93725bb7f7e1fcc691ccf4f58731ab2a7d5bfe42543865cc1fc44e2bc62c264b63244a3438dd13966f7d6a115edd03d765b96a8dd5640"
+   "sha512": "6cecbbfd501c6d12b1a93725bb7f7e1fcc691ccf4f58731ab2a7d5bfe42543865cc1fc44e2bc62c264b63244a3438dd13966f7d6a115edd03d765b96a8dd5640",
+   "title": "Freecam",
+   "desc": "A highly customizable freecam mod.",
+   "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+   "page": "https://modrinth.com/project/freecam"
   },
   {
    "path": "mods/geckolib-fabric-26.2-5.5.7.jar",
@@ -440,14 +651,21 @@
    "size": 1185785,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/FJ4Z5QYo/geckolib-fabric-26.2-5.5.7.jar",
-   "sha512": "ded369dc77c7be2473c48f7b248732e10f56e1353ee87be230cf4306ae5c840b75b5632cacf462e6767bb824e8e04590a1aa53cf5d8c009c3fea2dbb1047065a"
+   "sha512": "ded369dc77c7be2473c48f7b248732e10f56e1353ee87be230cf4306ae5c840b75b5632cacf462e6767bb824e8e04590a1aa53cf5d8c009c3fea2dbb1047065a",
+   "title": "Geckolib",
+   "desc": "A 3D animation library for entities, blocks, items, armor, and more!",
+   "icon": "https://cdn.modrinth.com/data/8BmcQJ2H/012d1aadbc754995de66e8c149a56aa10b63fe05_96.webp",
+   "page": "https://modrinth.com/project/geckolib"
   },
   {
    "path": "mods/goldenhopper-fabric-26.2-1.7.0.jar",
    "sha1": "c36c2c0279f8582203c0dd5a8c6892ccec6c9392",
    "size": 135597,
    "kind": "mod",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/c36c2c0279f8582203c0dd5a8c6892ccec6c9392"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/c36c2c0279f8582203c0dd5a8c6892ccec6c9392",
+   "title": "Golden Hopper",
+   "desc": "Simply adds a Golden Hopper that can filter items, nothing more!",
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/c36c2c0279f8582203c0dd5a8c6892ccec6c9392.png"
   },
   {
    "path": "mods/graves-3.12.0+26.2.jar",
@@ -455,7 +673,11 @@
    "size": 770154,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/yn9u3ypm/versions/BZfhXd0q/graves-3.12.0%2B26.2.jar",
-   "sha512": "499f52b063b1313351d7128fc94f46ac0e256684ebd7d39206a6d331a74c7fb276364448ddb4563a8bc08f8ca3c948a2f7f065e70b23b10cf24686f69e8b3013"
+   "sha512": "499f52b063b1313351d7128fc94f46ac0e256684ebd7d39206a6d331a74c7fb276364448ddb4563a8bc08f8ca3c948a2f7f065e70b23b10cf24686f69e8b3013",
+   "title": "Universal Graves",
+   "desc": "Customisable grave mod for Fabric!",
+   "icon": "https://cdn.modrinth.com/data/yn9u3ypm/a933032aa191fdc43cd439074f5713f8351e7af9.png",
+   "page": "https://modrinth.com/project/universal-graves"
   },
   {
    "path": "mods/image2map-0.14.0+26.2.jar",
@@ -463,7 +685,11 @@
    "size": 869138,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/13RpG7dA/versions/RKJFfwTN/image2map-0.14.0%2B26.2.jar",
-   "sha512": "6f3c8fec4adc4e1520ecbe4e7f3ba462ae16982bae7af6a70b7e43543d343a9afe7501a0717b48b80c63ddc752281bb8351fd22838fdce6ebd56587b537ad5fd"
+   "sha512": "6f3c8fec4adc4e1520ecbe4e7f3ba462ae16982bae7af6a70b7e43543d343a9afe7501a0717b48b80c63ddc752281bb8351fd22838fdce6ebd56587b537ad5fd",
+   "title": "Image2Map",
+   "desc": "Turn images into maps!",
+   "icon": "https://cdn.modrinth.com/data/13RpG7dA/501cb456e7a651d84b489047ed51aa42234b14b9_96.webp",
+   "page": "https://modrinth.com/project/image2map"
   },
   {
    "path": "mods/iris-fabric-1.11.4+mc26.2.jar",
@@ -471,7 +697,11 @@
    "size": 2821616,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/gxZWWnKH/iris-fabric-1.11.4%2Bmc26.2.jar",
-   "sha512": "dee955580976aebc92373f5c2d88398ad1019b043c6254a41fe7ab8a6ca3a5ff29d58df2b22ec43a31198beb769e814658eef06fbf980066a2e2c216eeafd32a"
+   "sha512": "dee955580976aebc92373f5c2d88398ad1019b043c6254a41fe7ab8a6ca3a5ff29d58df2b22ec43a31198beb769e814658eef06fbf980066a2e2c216eeafd32a",
+   "title": "Iris Shaders",
+   "desc": "A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs",
+   "icon": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp",
+   "page": "https://modrinth.com/project/iris"
   },
   {
    "path": "mods/lambdynamiclights-4.12.4+26.2.jar",
@@ -479,7 +709,11 @@
    "size": 1344429,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/XVsaQXSm/lambdynamiclights-4.12.4%2B26.2.jar",
-   "sha512": "1e7c2abf18f4364cc8802c3ce21f9cbadd62074c1cf9829c025fe0d8dd04b6c7b47ca8fe6783b2399939fda0e40001d43dd82b6bced43546e9c26622ef3708c2"
+   "sha512": "1e7c2abf18f4364cc8802c3ce21f9cbadd62074c1cf9829c025fe0d8dd04b6c7b47ca8fe6783b2399939fda0e40001d43dd82b6bced43546e9c26622ef3708c2",
+   "title": "LambDynamicLights - Dynamic Lights",
+   "desc": "Adds dynamic lights to Minecraft as the most feature-complete and optimized dynamic lighting mod.",
+   "icon": "https://cdn.modrinth.com/data/yBW8D80W/d4f5c3ff8df7caf024178b04eca6d69f95979cfe_96.webp",
+   "page": "https://modrinth.com/project/lambdynamiclights"
   },
   {
    "path": "mods/language-reload-1.7.7+26.2.jar",
@@ -487,7 +721,11 @@
    "size": 77258,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/L79IylWm/language-reload-1.7.7%2B26.2.jar",
-   "sha512": "b8516564b2ec47f34569843dc72d93d4053122693377193e3063b38602e760c8e1177239cb1a8d7b04d4c1e1b8476f66a13bac4d956fa9ad4666411476a78fdc"
+   "sha512": "b8516564b2ec47f34569843dc72d93d4053122693377193e3063b38602e760c8e1177239cb1a8d7b04d4c1e1b8476f66a13bac4d956fa9ad4666411476a78fdc",
+   "title": "Language Reload",
+   "desc": "Reduces load times and adds fallbacks for languages",
+   "icon": "https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png",
+   "page": "https://modrinth.com/project/language-reload"
   },
   {
    "path": "mods/libIPN-fabric-26.2-6.9.0.jar",
@@ -495,7 +733,11 @@
    "size": 640838,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/gCGiN7gp/libIPN-fabric-26.2-6.9.0.jar",
-   "sha512": "8cccc8dcb0f27a441f7910b2ebe56d932a73108639075e7f49ebed7d1669f278cb0a8ecf3453233f369d2ab0feccc620da4864ce66881a046ef798893cdb0de9"
+   "sha512": "8cccc8dcb0f27a441f7910b2ebe56d932a73108639075e7f49ebed7d1669f278cb0a8ecf3453233f369d2ab0feccc620da4864ce66881a046ef798893cdb0de9",
+   "title": "libIPN",
+   "desc": "Inventory Profiles Next GUI/Config library",
+   "icon": "https://cdn.modrinth.com/data/onSQdWhM/feb2d62d9f150539bfd2a69d373866b1e643545c_96.webp",
+   "page": "https://modrinth.com/project/libipn"
   },
   {
    "path": "mods/lithium-fabric-0.25.3+mc26.2.jar",
@@ -503,7 +745,11 @@
    "size": 912850,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/f7vZ0VWU/lithium-fabric-0.25.3%2Bmc26.2.jar",
-   "sha512": "148b638f3c6229fbaf487120a2344a0af5e411a5aa6533d5db9d75da0a8c0d8304f63eb4cca13f4d03b2c9b4c23d559dd74c1d832422ef8a3087bd005e62a8bd"
+   "sha512": "148b638f3c6229fbaf487120a2344a0af5e411a5aa6533d5db9d75da0a8c0d8304f63eb4cca13f4d03b2c9b4c23d559dd74c1d832422ef8a3087bd005e62a8bd",
+   "title": "Lithium",
+   "desc": "No-compromises game logic optimization mod, useful for both single-player games and multi-player servers.",
+   "icon": "https://cdn.modrinth.com/data/gvQqBUqZ/bcc8686c13af0143adf4285d741256af824f70b7_96.webp",
+   "page": "https://modrinth.com/project/lithium"
   },
   {
    "path": "mods/main-menu-credits-1.4.0+26.2-universal.jar",
@@ -511,7 +757,11 @@
    "size": 31011,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/qJDfP7WN/versions/swCvQBI6/main-menu-credits-1.4.0%2B26.2-universal.jar",
-   "sha512": "5d718db852914a19bbb27c44e0b42b2fa33e2435fdc137e14244bdb84a92f1341cb1996cc3f0fa668c95460ca437ef0c930d5e6a9489991d3cf8b88a2abf8272"
+   "sha512": "5d718db852914a19bbb27c44e0b42b2fa33e2435fdc137e14244bdb84a92f1341cb1996cc3f0fa668c95460ca437ef0c930d5e6a9489991d3cf8b88a2abf8272",
+   "title": "Main Menu Credits",
+   "desc": "Adds a way of adding information to the user's title screen.",
+   "icon": "https://cdn.modrinth.com/data/qJDfP7WN/e2acf6f5e78b9d5a868256cc95f77a35affdeb4b_96.webp",
+   "page": "https://modrinth.com/project/main-menu-credits"
   },
   {
    "path": "mods/mixintrace-1.0-26.1-universal.jar",
@@ -519,14 +769,20 @@
    "size": 7167,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/Ok6FyXJ9/versions/j3SeQVjR/mixintrace-1.0-26.1-universal.jar",
-   "sha512": "d1b4762208b4d056b1a4313dbf661a5116d5614c3d8f90ff64c1977a7581a438067869688b34bca6e1f8068ca47abddc599dcbd64760e30a7b33bf6f4b5b220c"
+   "sha512": "d1b4762208b4d056b1a4313dbf661a5116d5614c3d8f90ff64c1977a7581a438067869688b34bca6e1f8068ca47abddc599dcbd64760e30a7b33bf6f4b5b220c",
+   "title": "MixinTrace Reborn",
+   "desc": "Adds a list of mixins in the stacktrace to crash reports.",
+   "icon": "https://cdn.modrinth.com/data/Ok6FyXJ9/b136b20ff0e32fa553dfd465453a88e638c5cec9_96.webp",
+   "page": "https://modrinth.com/project/mixintrace-reborn"
   },
   {
    "path": "mods/mjeeves-logo-1.1.0.jar",
    "sha1": "84aee2aad53a88b6488a5cc3add8b8e7422c321d",
    "size": 7422,
    "kind": "mod",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/84aee2aad53a88b6488a5cc3add8b8e7422c321d"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/84aee2aad53a88b6488a5cc3add8b8e7422c321d",
+   "title": "Marcos Jeeves Logo",
+   "desc": "Deixa o logo do menu principal maior e tira panorama do menu pela freecam (F8)."
   },
   {
    "path": "mods/modernfix-5.27.19-build.1.jar",
@@ -534,7 +790,11 @@
    "size": 1173963,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/TUWH6NZu/modernfix-5.27.19-build.1.jar",
-   "sha512": "10588c52d75af917c06e26d81cd39f89be8b523925cea0a80588077b177aa8b2461aeaa102c390c9a3dca414b624ccc9adc87c3ab92360ab3af6e1430571d141"
+   "sha512": "10588c52d75af917c06e26d81cd39f89be8b523925cea0a80588077b177aa8b2461aeaa102c390c9a3dca414b624ccc9adc87c3ab92360ab3af6e1430571d141",
+   "title": "ModernFix-mVUS",
+   "desc": "A fork of ModernFix that adds minor version update support.",
+   "icon": "https://cdn.modrinth.com/data/TjSm1wrD/e1d2433476995be1b1a94ff1afaf6167752274ae_96.webp",
+   "page": "https://modrinth.com/project/modernfix-mvus"
   },
   {
    "path": "mods/modmenu-20.0.2.jar",
@@ -542,7 +802,11 @@
    "size": 616610,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/WdLLrOzD/modmenu-20.0.2.jar",
-   "sha512": "9baebd229ff5a0a377a0269f2a8783dd9bde682b0773d9ce380dedf61b214676f1d13b9904e84403afb418c13d3ee23c3120e09032c53cb4c762091af1a4b0fb"
+   "sha512": "9baebd229ff5a0a377a0269f2a8783dd9bde682b0773d9ce380dedf61b214676f1d13b9904e84403afb418c13d3ee23c3120e09032c53cb4c762091af1a4b0fb",
+   "title": "Mod Menu",
+   "desc": "Adds a mod menu to view the list of mods you have installed.",
+   "icon": "https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png",
+   "page": "https://modrinth.com/project/modmenu"
   },
   {
    "path": "mods/morechathistory-2.0.0.jar",
@@ -550,7 +814,11 @@
    "size": 3773,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/8qkXwOnk/versions/qpDhYv1Y/morechathistory-2.0.0.jar",
-   "sha512": "e85558f3effe8baee6394b61f48981989d22e181a3b8772c0f521022914d4c3603785e0e23a8df4a5e6ce9407c6abb8cf7d73183901908227a5623daadf30d67"
+   "sha512": "e85558f3effe8baee6394b61f48981989d22e181a3b8772c0f521022914d4c3603785e0e23a8df4a5e6ce9407c6abb8cf7d73183901908227a5623daadf30d67",
+   "title": "More Chat History",
+   "desc": "Increases the maximum length of chat history.",
+   "icon": "https://cdn.modrinth.com/data/8qkXwOnk/icon.png",
+   "page": "https://modrinth.com/project/morechathistory"
   },
   {
    "path": "mods/moreculling-fabric-26.2-1.8.1.jar",
@@ -558,7 +826,11 @@
    "size": 363646,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/51shyZVL/versions/D5oVCouK/moreculling-fabric-26.2-1.8.1.jar",
-   "sha512": "9c331ba5f2ce9c322c41aa577f1029f3420d5507d0d942aadbb43fb9bd82e7da6f72e3a0b26c4ad96394669a99a7feb512b5119b3095fde2e0a437bf68c08b40"
+   "sha512": "9c331ba5f2ce9c322c41aa577f1029f3420d5507d0d942aadbb43fb9bd82e7da6f72e3a0b26c4ad96394669a99a7feb512b5119b3095fde2e0a437bf68c08b40",
+   "title": "More Culling",
+   "desc": "A mod that changes how multiple types of culling are handled in order to improve performance",
+   "icon": "https://cdn.modrinth.com/data/51shyZVL/c51b07193b56e952269ef50101d12aecba2b4747_96.webp",
+   "page": "https://modrinth.com/project/moreculling"
   },
   {
    "path": "mods/mru-1.0.41+26.2-fabric.jar",
@@ -566,7 +838,11 @@
    "size": 155863,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/bXhWTAZu/mru-1.0.41%2B26.2-fabric.jar",
-   "sha512": "3ad629d4f1acf2699b1a3980239ba851e119c90b3da62d80d627b668195d5005c7ebcc7ef137debe0374037a837366d9b9513233c090eb2573f140ec28da1ee1"
+   "sha512": "3ad629d4f1acf2699b1a3980239ba851e119c90b3da62d80d627b668195d5005c7ebcc7ef137debe0374037a837366d9b9513233c090eb2573f140ec28da1ee1",
+   "title": "MRU",
+   "desc": "A library mod used by Cassian and IMB11's mods to function.",
+   "icon": "https://cdn.modrinth.com/data/SNVQ2c0g/82339bfc8a0a3a6a3c376f5c29555a378379cfa0_96.webp",
+   "page": "https://modrinth.com/project/mru"
   },
   {
    "path": "mods/notenoughanimations-fabric-1.12.5-mc26.2.jar",
@@ -574,7 +850,11 @@
    "size": 1863477,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/ocinaOmO/notenoughanimations-fabric-1.12.5-mc26.2.jar",
-   "sha512": "9f15eddd257f0ee892fc761fbe416fe513dd53a31857a5cafccb28d92ed9598c4a999d11200fdc2d36e8baaa5ccf5e3665081a72289e11471a0c52800735fa30"
+   "sha512": "9f15eddd257f0ee892fc761fbe416fe513dd53a31857a5cafccb28d92ed9598c4a999d11200fdc2d36e8baaa5ccf5e3665081a72289e11471a0c52800735fa30",
+   "title": "Not Enough Animations",
+   "desc": "Bringing first-person animations to the third-person",
+   "icon": "https://cdn.modrinth.com/data/MPCX6s5C/b97fd5f7a893165052408b747286d6eb38d57abb_96.webp",
+   "page": "https://modrinth.com/project/not-enough-animations"
   },
   {
    "path": "mods/optigui-2.3.0-beta.10+26.2.jar",
@@ -582,7 +862,11 @@
    "size": 610116,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/JuksLGBQ/versions/FC0X8ap5/optigui-2.3.0-beta.10%2B26.2.jar",
-   "sha512": "42910eb6bbae735df370418c38f007a075cea79cdceb5c0d95a30c8be49d06938466ff10ae354e5107555540c1c498736da074c028080c44656e02ac286a262b"
+   "sha512": "42910eb6bbae735df370418c38f007a075cea79cdceb5c0d95a30c8be49d06938466ff10ae354e5107555540c1c498736da074c028080c44656e02ac286a262b",
+   "title": "OptiGUI",
+   "desc": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+   "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+   "page": "https://modrinth.com/project/optigui"
   },
   {
    "path": "mods/paginatedadvancements-2.8.0+26.2.jar",
@@ -590,7 +874,11 @@
    "size": 80718,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/pJogNFap/versions/Ra3zz0eG/paginatedadvancements-2.8.0%2B26.2.jar",
-   "sha512": "593e7d3b30d8f76cc6c24e19b6ea3b0d22d8c558b9989275bdc4a8cd6dd8bd1bcc4fd68080aede1fa7a7c0522d471af3457fd05d86aaa4308bd046aad24aae4b"
+   "sha512": "593e7d3b30d8f76cc6c24e19b6ea3b0d22d8c558b9989275bdc4a8cd6dd8bd1bcc4fd68080aede1fa7a7c0522d471af3457fd05d86aaa4308bd046aad24aae4b",
+   "title": "Paginated Advancements & Custom Frames",
+   "desc": "Better advancements screen",
+   "icon": "https://cdn.modrinth.com/data/pJogNFap/icon.png",
+   "page": "https://modrinth.com/project/paginatedadvancements"
   },
   {
    "path": "mods/particlerain-4.0.0-beta.11+26.2-fabric.jar",
@@ -598,7 +886,11 @@
    "size": 621659,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/oPqk9oQ8/particlerain-4.0.0-beta.11%2B26.2-fabric.jar",
-   "sha512": "29035d0795bd5c37f681353c4054341f569065379b9859055bb7e4ca4ef42595c6a58a3600febcd529a4af46bbaf689985d4f3ca150eb4fe7c965c0f6c68107f"
+   "sha512": "29035d0795bd5c37f681353c4054341f569065379b9859055bb7e4ca4ef42595c6a58a3600febcd529a4af46bbaf689985d4f3ca150eb4fe7c965c0f6c68107f",
+   "title": "Particle Rain",
+   "desc": "Replaces weather with prettier particle effects",
+   "icon": "https://cdn.modrinth.com/data/nrikgvxm/e637304d1bec07c39e833d810aa4bdbb9703bf95_96.webp",
+   "page": "https://modrinth.com/project/particle-rain"
   },
   {
    "path": "mods/placeholder-api-3.1.0-beta.1+26.2.jar",
@@ -606,7 +898,11 @@
    "size": 254973,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/NDqH16LT/placeholder-api-3.1.0-beta.1%2B26.2.jar",
-   "sha512": "07b6fc802559d54ec6577f6e2788926ef391d755206c2bfb0528280977885cae4bc0c517d8a53eb6f34092015ebe6c41210627d255aa6504662daefa8fb76397"
+   "sha512": "07b6fc802559d54ec6577f6e2788926ef391d755206c2bfb0528280977885cae4bc0c517d8a53eb6f34092015ebe6c41210627d255aa6504662daefa8fb76397",
+   "title": "Text Placeholder API",
+   "desc": "Placeholder and Text manipulation library for your Minecraft mods.",
+   "icon": "https://cdn.modrinth.com/data/eXts2L7r/e9c9990896e6422bffc5f73d2c41b8f077348f83.png",
+   "page": "https://modrinth.com/project/placeholder-api"
   },
   {
    "path": "mods/polymer-bundled-0.17.5+26.2.jar",
@@ -614,7 +910,11 @@
    "size": 1408068,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/xGdtZczs/versions/561YnR5f/polymer-bundled-0.17.5%2B26.2.jar",
-   "sha512": "bcf72922fba4a6a94cdce10c55018e616831be9d780345ddd010e0de35c6aa7e1e5863ac7afbb9738514b3a4ea4702779631c465e19c390c754b941687b42bcb"
+   "sha512": "bcf72922fba4a6a94cdce10c55018e616831be9d780345ddd010e0de35c6aa7e1e5863ac7afbb9738514b3a4ea4702779631c465e19c390c754b941687b42bcb",
+   "title": "Polymer",
+   "desc": "Library for creating better server side content!",
+   "icon": "https://cdn.modrinth.com/data/xGdtZczs/icon.png",
+   "page": "https://modrinth.com/project/polymer"
   },
   {
    "path": "mods/polytone-26.2-6.7.0-fabric.jar",
@@ -622,7 +922,11 @@
    "size": 1650619,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/3qAYkBMB/versions/lYQCw7V3/polytone-26.2-6.7.0-fabric.jar",
-   "sha512": "ea2b29f53eac0328bb37e91daa344d880e78ea0157112cf4a3894122b7c8a9753295c48ea6515dc1cd93e32bf2dc9cbe8975104c20c10323a3c3816f1b8ec71d"
+   "sha512": "ea2b29f53eac0328bb37e91daa344d880e78ea0157112cf4a3894122b7c8a9753295c48ea6515dc1cd93e32bf2dc9cbe8975104c20c10323a3c3816f1b8ec71d",
+   "title": "Polytone",
+   "desc": "Customize Map Color, Block Colors, Colormaps and Block Sounds, Biome Colors, dynamic colored lights, Dye Colors. Supports Optifine format. For Resource Packs",
+   "icon": "https://cdn.modrinth.com/data/3qAYkBMB/828636188cd2427eb1158dd1e0bddd42d318ccbf_96.webp",
+   "page": "https://modrinth.com/project/polytone"
   },
   {
    "path": "mods/puzzle-fabric-2.3.1+26.2.jar",
@@ -630,7 +934,11 @@
    "size": 97609,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/3IuO68q1/versions/O8oBjnDH/puzzle-fabric-2.3.1%2B26.2.jar",
-   "sha512": "1bc9ba65f41e5c59755b78ec8c933945ac031f3306c8270dcab68b016fe92079617e00c86a8310b07cb9e24477260dfa7c908854354dcc7db53876fc48884abc"
+   "sha512": "1bc9ba65f41e5c59755b78ec8c933945ac031f3306c8270dcab68b016fe92079617e00c86a8310b07cb9e24477260dfa7c908854354dcc7db53876fc48884abc",
+   "title": "Puzzle",
+   "desc": "Adds resourcepack features and a GUI to configure OptiFine alternatives more conveniently.",
+   "icon": "https://cdn.modrinth.com/data/3IuO68q1/7f24e545ac7779557dfffb89b6e0981d0c2d4a7e_96.webp",
+   "page": "https://modrinth.com/project/puzzle"
   },
   {
    "path": "mods/raid-restore-1.5.0.jar",
@@ -638,7 +946,11 @@
    "size": 24415,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/7YpmyzZr/versions/KDZS6IER/raid-restore-1.5.0.jar",
-   "sha512": "1aef6421ae6d959a10d5b448acf2c2bd35cd3fcf32c53e8e9a073acca5262bd492177c1e1f9cf8302f919ccc804d72f9734fb8a66d5bf092e7e84f3e99b82ed1"
+   "sha512": "1aef6421ae6d959a10d5b448acf2c2bd35cd3fcf32c53e8e9a073acca5262bd492177c1e1f9cf8302f919ccc804d72f9734fb8a66d5bf092e7e84f3e99b82ed1",
+   "title": "Raid Restorer",
+   "desc": "Restores the raid mechanic like it was in 1.20 - makes stacked raid farms work again",
+   "icon": "https://cdn.modrinth.com/data/7YpmyzZr/da475a2580e8c82ab9e987d8b2e902a8935180f2.png",
+   "page": "https://modrinth.com/project/raid-restore"
   },
   {
    "path": "mods/reeses-sodium-options-fabric-2.2.3+mc26.2.jar",
@@ -646,14 +958,21 @@
    "size": 259465,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/PH4SPorH/reeses-sodium-options-fabric-2.2.3%2Bmc26.2.jar",
-   "sha512": "2dbd97ca7013c6e88a475a55b828c50234c6060cc7a20843c9aadecdd561e1a690d7d0ba0ddb9dce30f8ebfdc02e113ffce7c9067ab63cf5c780a2e1d4139aa7"
+   "sha512": "2dbd97ca7013c6e88a475a55b828c50234c6060cc7a20843c9aadecdd561e1a690d7d0ba0ddb9dce30f8ebfdc02e113ffce7c9067ab63cf5c780a2e1d4139aa7",
+   "title": "Reese's Sodium Options",
+   "desc": "Alternative Options Menu for Sodium",
+   "icon": "https://cdn.modrinth.com/data/Bh37bMuy/icon.png",
+   "page": "https://modrinth.com/project/reeses-sodium-options"
   },
   {
    "path": "mods/refurbished_furniture-fabric-26.2-1.0.25.jar",
    "sha1": "e63ff20511263242e6999344bfb6dfa2b4c3a8dd",
    "size": 7264418,
    "kind": "mod",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/e63ff20511263242e6999344bfb6dfa2b4c3a8dd"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/e63ff20511263242e6999344bfb6dfa2b4c3a8dd",
+   "title": "MrCrayfish's Furniture Mod: Refurbished",
+   "desc": "The next generation of MrCrayfish's Furniture Mod, built from the ground up with brand-new blocks, models, original sounds, and gameplay mechanics. Experience the new yet familiar charm of the original mod, and furnish your house with the hundreds of new and original decorations and functional blocks. Jump into new gameplay mechanics with the introduction of the electricity system to power all your appliances and electronics.",
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/e63ff20511263242e6999344bfb6dfa2b4c3a8dd.png"
   },
   {
    "path": "mods/renice-shot-1.0.0+mc26.2.jar",
@@ -661,7 +980,11 @@
    "size": 44683,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/ZDCwiIc3/versions/Grf7gEu1/renice-shot-1.0.0%2Bmc26.2.jar",
-   "sha512": "523223bb3aa0db427be56be9f590dc45226c19ac92ae6c6b77f373273ad0068573659ec96fe6afb69974dbc10c48bda65f91dcfea08d52fd64117e220271f02d"
+   "sha512": "523223bb3aa0db427be56be9f590dc45226c19ac92ae6c6b77f373273ad0068573659ec96fe6afb69974dbc10c48bda65f91dcfea08d52fd64117e220271f02d",
+   "title": "Renice Shot",
+   "desc": "A Fabric client mod for taking high-resolution screenshots.",
+   "icon": "https://cdn.modrinth.com/data/ZDCwiIc3/c6a7ece0167f8f4f4703a9468b125321a47d34bd.png",
+   "page": "https://modrinth.com/project/renice-shot"
   },
   {
    "path": "mods/rrls-5.2.8+mc.26.2.jar",
@@ -669,7 +992,11 @@
    "size": 119145,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/DVwuMj1w/rrls-5.2.8%2Bmc.26.2.jar",
-   "sha512": "19e5e346de40f92a8e821bdaa1ddefd342b4f6b56e0bf526a24a08f8bdb8ef88cab1f6ddc893b092bdad196f24a31d1df0d006808a2d69689774cd2e8a503b58"
+   "sha512": "19e5e346de40f92a8e821bdaa1ddefd342b4f6b56e0bf526a24a08f8bdb8ef88cab1f6ddc893b092bdad196f24a31d1df0d006808a2d69689774cd2e8a503b58",
+   "title": "Remove Reloading Screen",
+   "desc": "Makes resource packs load in the background, allowing you to do other things while waiting!",
+   "icon": "https://cdn.modrinth.com/data/ZP7xHXtw/7a416b09817a79adfa6a3ef9368990135e276821_96.webp",
+   "page": "https://modrinth.com/project/rrls"
   },
   {
    "path": "mods/skinlayers3d-fabric-1.11.3-mc26.2.jar",
@@ -677,7 +1004,11 @@
    "size": 1890348,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/AfYGPfcD/skinlayers3d-fabric-1.11.3-mc26.2.jar",
-   "sha512": "552bafff617fec708739faeb0a94001f5180aced60dc298710b9217893c3b7448c5acfed926f31d162978b4532e7d85a4887e8128bc6579c48a7e7a55aab79c2"
+   "sha512": "552bafff617fec708739faeb0a94001f5180aced60dc298710b9217893c3b7448c5acfed926f31d162978b4532e7d85a4887e8128bc6579c48a7e7a55aab79c2",
+   "title": "3D Skin Layers",
+   "desc": "Render the player skin layer in 3d!",
+   "icon": "https://cdn.modrinth.com/data/zV5r3pPn/ff7010d4ec0275609866c8b0f603b25e25949c08_96.webp",
+   "page": "https://modrinth.com/project/3dskinlayers"
   },
   {
    "path": "mods/skinrestorer-2.11.0+26.1-fabric.jar",
@@ -685,7 +1016,11 @@
    "size": 285906,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/rPmMM0mv/skinrestorer-2.11.0%2B26.1-fabric.jar",
-   "sha512": "99765550112f89ccacce7e9999c4c6315783a779f3a94bbb227a95671458552984aacca2fb4ea57ef49a902b254d30502f3a7897d6e9d0fd488496d1a0d218d1"
+   "sha512": "99765550112f89ccacce7e9999c4c6315783a779f3a94bbb227a95671458552984aacca2fb4ea57ef49a902b254d30502f3a7897d6e9d0fd488496d1a0d218d1",
+   "title": "Skin Restorer",
+   "desc": "A server-side mod for managing and restoring player skins.",
+   "icon": "https://cdn.modrinth.com/data/ghrZDhGW/f5bc55cd7b07f988b5f28d7d3f0a4c8e9f480bc1_96.webp",
+   "page": "https://modrinth.com/project/skinrestorer"
   },
   {
    "path": "mods/skyboxify-3.3.1+26.2-fabric.jar",
@@ -693,7 +1028,11 @@
    "size": 307126,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/DWuwk8aA/versions/rChaTdfe/skyboxify-3.3.1%2B26.2-fabric.jar",
-   "sha512": "2cfd3cb2b1e6dcefa5040be5907d211c806fb104eeaec33819143b995fdb64063b8dbdcb29ee191c7a56134ff36852e0032855a41c02d228ab54c087aea28a15"
+   "sha512": "2cfd3cb2b1e6dcefa5040be5907d211c806fb104eeaec33819143b995fdb64063b8dbdcb29ee191c7a56134ff36852e0032855a41c02d228ab54c087aea28a15",
+   "title": "Skyboxify",
+   "desc": "A skybox mod that allows you to use OptiFine skies in Fabric 1.21+",
+   "icon": "https://cdn.modrinth.com/data/DWuwk8aA/7fe3045177b02be3aaf2706fdbbe469a1e268bd6_96.webp",
+   "page": "https://modrinth.com/project/skyboxify"
   },
   {
    "path": "mods/sodium-extra-fabric-0.9.3+mc26.2.jar",
@@ -701,7 +1040,11 @@
    "size": 482602,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/Fu02wj4x/sodium-extra-fabric-0.9.3%2Bmc26.2.jar",
-   "sha512": "d8caeb19c0439f06c5e885582b19980019c347a9685a8a41e5a94b9afd390a6b82b21c44541cc58b88a8ae1430f4410dff2e488833c900f7ea4705ae171321d7"
+   "sha512": "d8caeb19c0439f06c5e885582b19980019c347a9685a8a41e5a94b9afd390a6b82b21c44541cc58b88a8ae1430f4410dff2e488833c900f7ea4705ae171321d7",
+   "title": "Sodium Extra",
+   "desc": "A Sodium addon that adds features that shouldn't be in Sodium.",
+   "icon": "https://cdn.modrinth.com/data/PtjYWJkn/0df4fb22a11e1dcb5e83cb0aadd275b571aca7a9_96.webp",
+   "page": "https://modrinth.com/project/sodium-extra"
   },
   {
    "path": "mods/sodium-fabric-0.9.2+mc26.2.jar",
@@ -709,7 +1052,11 @@
    "size": 1885572,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/xJZxADzI/sodium-fabric-0.9.2%2Bmc26.2.jar",
-   "sha512": "9b7a7aade8824543ce2a804fddfd04e37f57d1f91c00574e7dc87e554eb1835d888313ee6f715a7599bd729840cf01fd74e02aeae87b4e5a3c10c34a016e407c"
+   "sha512": "9b7a7aade8824543ce2a804fddfd04e37f57d1f91c00574e7dc87e554eb1835d888313ee6f715a7599bd729840cf01fd74e02aeae87b4e5a3c10c34a016e407c",
+   "title": "Sodium",
+   "desc": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+   "icon": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+   "page": "https://modrinth.com/project/sodium"
   },
   {
    "path": "mods/sodium-shadowy-path-blocks-fabric-7.0.0.jar",
@@ -717,7 +1064,11 @@
    "size": 67690,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/ygm51jhU/sodium-shadowy-path-blocks-fabric-7.0.0.jar",
-   "sha512": "8e8b87f5c50d0c183ff9aff5bbfc8334498b6f8da093de4adbf18773602f0c1de0d0bb71d1f5af35e7b811b3e788a55db525b67ea52ba0de6935f2e46f321a9e"
+   "sha512": "8e8b87f5c50d0c183ff9aff5bbfc8334498b6f8da093de4adbf18773602f0c1de0d0bb71d1f5af35e7b811b3e788a55db525b67ea52ba0de6935f2e46f321a9e",
+   "title": "Sodium Shadowy Path Blocks (SSPB)",
+   "desc": "Reintroduces vanilla-like smooth lighting to non-full blocks (e.g. dirt paths and how they have dark shading when directly next to a full block) when using Sodium. ",
+   "icon": "https://cdn.modrinth.com/data/EIa1eiMm/7ea3bc26470ba1f45b1c980d5058b033a752396b_96.webp",
+   "page": "https://modrinth.com/project/sodium-shadowy-path-blocks"
   },
   {
    "path": "mods/sounds-2.5.1+edge+26.2-fabric.jar",
@@ -725,7 +1076,11 @@
    "size": 8140184,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/kv2RxMQu/sounds-2.5.1%2Bedge%2B26.2-fabric.jar",
-   "sha512": "7563d48eea3c195b516130359199ec981826bf1c1aa757b23f5e6f1aca7afb27a5992ac2f37231f9101c5ccb0d13b737a9af37c47169846f826e0b0243188311"
+   "sha512": "7563d48eea3c195b516130359199ec981826bf1c1aa757b23f5e6f1aca7afb27a5992ac2f37231f9101c5ccb0d13b737a9af37c47169846f826e0b0243188311",
+   "title": "Sounds",
+   "desc": "It's what it says on the tin. A complete upgrade to Minecraft's SFX with over 170 new sound effects for UIs, items, blocks and more.",
+   "icon": "https://cdn.modrinth.com/data/ZouiUX7t/b6ae84ea14654245f58856722473afeddf72360c_96.webp",
+   "page": "https://modrinth.com/project/sound"
   },
   {
    "path": "mods/travelersbackpack-fabric-26.2-11.3.2.jar",
@@ -733,7 +1088,11 @@
    "size": 1499083,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/rlloIFEV/versions/jp51VM8M/travelersbackpack-fabric-26.2-11.3.2.jar",
-   "sha512": "55641958666fda1c94064c2f16e2791687ed2f78137c4a23b75a6df3e6396be58dcf6dbaf925059f2fb6466c81b5bb814b7518a4ea4624646757497fc9d267ec"
+   "sha512": "55641958666fda1c94064c2f16e2791687ed2f78137c4a23b75a6df3e6396be58dcf6dbaf925059f2fb6466c81b5bb814b7518a4ea4624646757497fc9d267ec",
+   "title": "Traveler's Backpack",
+   "desc": "Unique and upgradeable backpacks with customisation, Curios API/Trinkets integration and more!",
+   "icon": "https://cdn.modrinth.com/data/rlloIFEV/271b2133a315ee3d864ea5a429472f0e71591fe3_96.webp",
+   "page": "https://modrinth.com/project/travelersbackpack"
   },
   {
    "path": "mods/vanilla-refresh-1.4.31.jar",
@@ -741,7 +1100,11 @@
    "size": 1162761,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/gWO6Zqey/versions/e4Gn0vUO/vanilla-refresh-1.4.31.jar",
-   "sha512": "1944425ba4da0323eb71fb150382e02d362807364b6d38b7783ccd91b8c2434ae374a742f15e96987b1dee78b523a542c5d45273ec6820ae0ca0da86c4fcecfb"
+   "sha512": "1944425ba4da0323eb71fb150382e02d362807364b6d38b7783ccd91b8c2434ae374a742f15e96987b1dee78b523a542c5d45273ec6820ae0ca0da86c4fcecfb",
+   "title": "Vanilla Refresh",
+   "desc": "Enhancing Minecraft's experience with a variety of 30+ QOL features, like player sitting and a day counter.",
+   "icon": "https://cdn.modrinth.com/data/gWO6Zqey/4d6ac282afe713a4413cc8f230942c61a1b3c6e0_96.webp",
+   "page": "https://modrinth.com/project/vanilla-refresh"
   },
   {
    "path": "mods/vcinteraction-fabric-1.0.8+26.2.jar",
@@ -749,7 +1112,11 @@
    "size": 476281,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/qsSP2ZZ0/versions/luUS5Hod/vcinteraction-fabric-1.0.8%2B26.2.jar",
-   "sha512": "4f2f6fe0675dc7a95275de8251870e0cc79b2657e46010038a85aaee401f39636b566ed46dd0b213ad5ece41c1e73d3380ac8d293393c3162a849f3d63b212dd"
+   "sha512": "4f2f6fe0675dc7a95275de8251870e0cc79b2657e46010038a85aaee401f39636b566ed46dd0b213ad5ece41c1e73d3380ac8d293393c3162a849f3d63b212dd",
+   "title": "Voice Chat Interaction",
+   "desc": "Voice chat skulk sensor activation and warden detection",
+   "icon": "https://cdn.modrinth.com/data/qsSP2ZZ0/icon.png",
+   "page": "https://modrinth.com/project/voice-chat-interaction"
   },
   {
    "path": "mods/visuality-0.7.15+26.3.jar",
@@ -757,7 +1124,11 @@
    "size": 81970,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/BNe9kpJ7/visuality-0.7.15%2B26.3.jar",
-   "sha512": "90145cad547d329d5134eabbf45c7f35b1d0ce3ff2bcef8a1b187dc33723121b1a235c0cc259043588835b0cb7b31cba4aa84d738be810f0ea073308bec2eb4a"
+   "sha512": "90145cad547d329d5134eabbf45c7f35b1d0ce3ff2bcef8a1b187dc33723121b1a235c0cc259043588835b0cb7b31cba4aa84d738be810f0ea073308bec2eb4a",
+   "title": "Visuality",
+   "desc": "Little visual improvements by adding a bunch of new particles.",
+   "icon": "https://cdn.modrinth.com/data/rI0hvYcd/5c866549318e907bbfe0d525afe43cb17a36a481.png",
+   "page": "https://modrinth.com/project/visuality"
   },
   {
    "path": "mods/voicechat-fabric-2.6.24+26.2.jar",
@@ -765,7 +1136,11 @@
    "size": 5594023,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/Ls232EsW/voicechat-fabric-2.6.24%2B26.2.jar",
-   "sha512": "592c66fafdf00d9b9b23f23da8dbfd8bb996c2f639b8d55c2028a9fd55d79a7df67f1d23e1ef11a52919baa6b946a65190f805f884f0d50492db10d8bcd83db0"
+   "sha512": "592c66fafdf00d9b9b23f23da8dbfd8bb996c2f639b8d55c2028a9fd55d79a7df67f1d23e1ef11a52919baa6b946a65190f805f884f0d50492db10d8bcd83db0",
+   "title": "Simple Voice Chat",
+   "desc": "A working voice chat in Minecraft!",
+   "icon": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+   "page": "https://modrinth.com/project/simple-voice-chat"
   },
   {
    "path": "mods/yet_another_config_lib_v3-3.9.5+26.2-fabric.jar",
@@ -773,7 +1148,11 @@
    "size": 1121528,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/LlSShNCR/yet_another_config_lib_v3-3.9.5%2B26.2-fabric.jar",
-   "sha512": "bf709e5d1db2f104abb1e45d27dec39f10e0e2d546ec1e5df3a49b464c6f2b2daf39633e26e94e7869ae2a555258e5c4ee2d796c7d6d0e26300052a8de15052a"
+   "sha512": "bf709e5d1db2f104abb1e45d27dec39f10e0e2d546ec1e5df3a49b464c6f2b2daf39633e26e94e7869ae2a555258e5c4ee2d796c7d6d0e26300052a8de15052a",
+   "title": "YetAnotherConfigLib (YACL)",
+   "desc": "A builder-based configuration library for Minecraft!",
+   "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+   "page": "https://modrinth.com/project/yacl"
   },
   {
    "path": "mods/zoomify-2.16.1+26.2.jar",
@@ -781,7 +1160,11 @@
    "size": 562176,
    "kind": "mod",
    "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/QWTzJNJY/zoomify-2.16.1%2B26.2.jar",
-   "sha512": "0212fc1ded72d027df0d346546f45903b9c6cc37c521379724cf2d28eb8a9867a52f26391e690dcadeedcd32899d22b00b7405b2e6bbefd949fb9df383e3c5b4"
+   "sha512": "0212fc1ded72d027df0d346546f45903b9c6cc37c521379724cf2d28eb8a9867a52f26391e690dcadeedcd32899d22b00b7405b2e6bbefd949fb9df383e3c5b4",
+   "title": "Zoomify (Zoom)",
+   "desc": "A zoom mod with infinite customizability.",
+   "icon": "https://cdn.modrinth.com/data/w7ThoJFB/e2de67a0bfb9e8aa2347982ab3ec5463f26cca31_96.webp",
+   "page": "https://modrinth.com/project/zoomify"
   },
   {
    "path": "resourcepacks/SodiumTranslations.zip",
@@ -789,7 +1172,11 @@
    "size": 284917,
    "kind": "resourcepack",
    "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/Hhc7wgKA/SodiumTranslations.zip",
-   "sha512": "9bc23146065ec0edecc06119fc801014784ea669bb8f20e6833d413773243745467a13b0c22699da13a9698e7a0d98d90f97a57253b13ecd3b4756906f0b3dc9"
+   "sha512": "9bc23146065ec0edecc06119fc801014784ea669bb8f20e6833d413773243745467a13b0c22699da13a9698e7a0d98d90f97a57253b13ecd3b4756906f0b3dc9",
+   "title": "Translations for Sodium",
+   "desc": "Unofficial translations for the Sodium Minecraft mod",
+   "icon": "https://cdn.modrinth.com/data/yfDziwn1/907581019df45903df237952ce8d10ac37134cb5_96.webp",
+   "page": "https://modrinth.com/project/translations-for-sodium"
   },
   {
    "path": "resourcepacks/Chat Reporting Helper.zip",
@@ -797,21 +1184,31 @@
    "size": 70120,
    "kind": "resourcepack",
    "url": "https://cdn.modrinth.com/data/tN4E9NfV/versions/tHgpG6Uf/Chat%20Reporting%20Helper.zip",
-   "sha512": "83e1b968c82cd0218b9587254387b6c1c6d05d5c21cc77bf2cfaa7bf30df1a3bbf3964daaa52d4df34cfbfe67a7511ab58493b89b71df7513d7862f7971e5b33"
+   "sha512": "83e1b968c82cd0218b9587254387b6c1c6d05d5c21cc77bf2cfaa7bf30df1a3bbf3964daaa52d4df34cfbfe67a7511ab58493b89b71df7513d7862f7971e5b33",
+   "title": "Chat Reporting Helper",
+   "desc": "Adjusts game phrases to explain the player reporting functionality in a clearer way.",
+   "icon": "https://cdn.modrinth.com/data/tN4E9NfV/bfc2171527ac0d61843ec88ca9793dd0cb6fbd13_96.webp",
+   "page": "https://modrinth.com/project/chat-reporting-helper"
   },
   {
    "path": "resourcepacks/Mod Menu Helper.zip",
    "sha1": "e312af8544d49ebfb8cfc1eb2f21b90b29ad90fb",
    "size": 89609,
    "kind": "resourcepack",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/e312af8544d49ebfb8cfc1eb2f21b90b29ad90fb"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/e312af8544d49ebfb8cfc1eb2f21b90b29ad90fb",
+   "title": "Mod Menu Helper",
+   "desc": "",
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/e312af8544d49ebfb8cfc1eb2f21b90b29ad90fb.png"
   },
   {
    "path": "resourcepacks/Marcos Jeeves Edition.zip",
    "sha1": "fb5c978f043b7b4f0285e16936ab1c34b04a1efe",
    "size": 11784582,
    "kind": "resourcepack",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/fb5c978f043b7b4f0285e16936ab1c34b04a1efe"
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/fb5c978f043b7b4f0285e16936ab1c34b04a1efe",
+   "title": "Marcos Jeeves Edition",
+   "desc": "Minecraft Marcos Jeeves Edition\nLogo do menu",
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/fb5c978f043b7b4f0285e16936ab1c34b04a1efe.png"
   },
   {
    "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip",
@@ -820,7 +1217,11 @@
    "kind": "shader",
    "optional": "shaders",
    "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
-   "sha512": "45304b1d7862afdb2177b7e6226fc9c6737911d17a4ad46cc9c519ca4deb935f05072cd337cd8b19a15bb8062b57b54eceec7bdee4cd572d94858e2946d37d85"
+   "sha512": "45304b1d7862afdb2177b7e6226fc9c6737911d17a4ad46cc9c519ca4deb935f05072cd337cd8b19a15bb8062b57b54eceec7bdee4cd572d94858e2946d37d85",
+   "title": "Complementary Shaders - Reimagined",
+   "desc": "Preserving the elements of Minecraft with exceptional quality, detail, and performance.",
+   "icon": "https://cdn.modrinth.com/data/HVnmMxH1/79cb7c8123bbc54945305b2ebad6b8881efdf5f8_96.webp",
+   "page": "https://modrinth.com/project/complementary-reimagined"
   },
   {
    "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt",
