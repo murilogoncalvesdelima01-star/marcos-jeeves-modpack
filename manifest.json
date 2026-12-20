@@ -1,11 +1,11 @@
 {
  "name": "Marcos Jeeves Edition",
- "version": 5,
+ "version": 6,
  "minecraft": "26.2",
  "loader": "0.19.5",
  "shader": "ComplementaryReimagined_r5.9.3.zip",
  "server": "MarcosJeevesX.aternos.me",
- "instalador_versao": 3,
+ "instalador_versao": 4,
  "files": [
   {
    "path": "mods/ACE_mc26.2-5.0.1.jar",
