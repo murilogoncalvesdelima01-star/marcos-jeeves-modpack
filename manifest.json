@@ -1,11 +1,11 @@
 {
  "name": "Marcos Jeeves Edition",
- "version": 2,
+ "version": 3,
  "minecraft": "26.2",
  "loader": "0.19.5",
  "shader": "ComplementaryReimagined_r5.9.3.zip",
  "server": "MarcosJeevesX.aternos.me",
- "instalador_versao": 2,
+ "instalador_versao": 3,
  "files": [
   {
    "path": "mods/ACE_mc26.2-5.0.1.jar",
@@ -83,6 +83,7 @@
    "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/3ce966020800d35df4f517956e2c7a9043803f30",
    "title": "Cerbons API",
    "desc": "API Library for CERBONS's minecraft mods.",
+   "library": true,
    "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/3ce966020800d35df4f517956e2c7a9043803f30.png"
   },
   {
@@ -131,7 +132,8 @@
    "title": "CreativeCore",
    "desc": "A core mod",
    "icon": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
-   "page": "https://modrinth.com/project/creativecore"
+   "page": "https://modrinth.com/project/creativecore",
+   "library": true
   },
   {
    "path": "mods/Discord-MC-Chat-3.0.0-beta.2.jar",
@@ -167,7 +169,8 @@
    "title": "Forge Config API Port",
    "desc": "NeoForge's & Forge's config systems provided to other modding ecosystems. Designed for a multiloader architecture.",
    "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
-   "page": "https://modrinth.com/project/forge-config-api-port"
+   "page": "https://modrinth.com/project/forge-config-api-port",
+   "library": true
   },
   {
    "path": "mods/FrozenLib-3.0-mc26.2-fabric.jar",
@@ -179,7 +182,8 @@
    "title": "FrozenLib",
    "desc": "A library for FrozenBlock's mods.",
    "icon": "https://cdn.modrinth.com/data/9KawNmQc/icon.png",
-   "page": "https://modrinth.com/project/frozenlib"
+   "page": "https://modrinth.com/project/frozenlib",
+   "library": true
   },
   {
    "path": "mods/GlitchCore-fabric-26.2-26.2.0.0.0.jar",
@@ -191,7 +195,8 @@
    "title": "GlitchCore",
    "desc": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
    "icon": "https://cdn.modrinth.com/data/s3dmwKy5/76dd9e7bc737a02b723730ab34f536ab43936980.png",
-   "page": "https://modrinth.com/project/glitchcore"
+   "page": "https://modrinth.com/project/glitchcore",
+   "library": true
   },
   {
    "path": "mods/ImmediatelyFast-Fabric-1.16.4+26.2.jar",
@@ -405,7 +410,8 @@
    "title": "Cardinal Components API",
    "desc": "A data attachment API that is easy, modular, and extremely fast.",
    "icon": "https://cdn.modrinth.com/data/K01OU20C/c95792db39092b68abb6266237382281d441ad9d.webp",
-   "page": "https://modrinth.com/project/cardinal-components-api"
+   "page": "https://modrinth.com/project/cardinal-components-api",
+   "library": true
   },
   {
    "path": "mods/chat_heads-1.3.0-fabric-26.1.jar",
@@ -441,7 +447,8 @@
    "title": "Cloth Config API",
    "desc": "Configuration Library for Minecraft Mods",
    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
-   "page": "https://modrinth.com/project/cloth-config"
+   "page": "https://modrinth.com/project/cloth-config",
+   "library": true
   },
   {
    "path": "mods/collective-26.2.0-8.40.jar",
@@ -453,7 +460,8 @@
    "title": "Collective",
    "desc": "🎓 Collective is a shared library with common code for all of Serilum's mods.",
    "icon": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
-   "page": "https://modrinth.com/project/collective"
+   "page": "https://modrinth.com/project/collective",
+   "library": true
   },
   {
    "path": "mods/continuity-3.0.1+26.2.jar",
@@ -573,7 +581,8 @@
    "title": "Fabric API",
    "desc": "Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain.",
    "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
-   "page": "https://modrinth.com/project/fabric-api"
+   "page": "https://modrinth.com/project/fabric-api",
+   "library": true
   },
   {
    "path": "mods/fabric-language-kotlin-1.14.1+kotlin.2.4.20.jar",
@@ -585,7 +594,8 @@
    "title": "Fabric Language Kotlin",
    "desc": "This is a mod that enables usage of the Kotlin programming language for Fabric mods.",
    "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
-   "page": "https://modrinth.com/project/fabric-language-kotlin"
+   "page": "https://modrinth.com/project/fabric-language-kotlin",
+   "library": true
   },
   {
    "path": "mods/fallingleaves-2.0.7+26.1.jar",
@@ -631,6 +641,7 @@
    "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/e11e02bf58b3e8daa930f0936109198735fe92d4",
    "title": "Framework",
    "desc": "A library providing powerful utilities for developers",
+   "library": true,
    "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/e11e02bf58b3e8daa930f0936109198735fe92d4.png"
   },
   {
@@ -655,7 +666,8 @@
    "title": "Geckolib",
    "desc": "A 3D animation library for entities, blocks, items, armor, and more!",
    "icon": "https://cdn.modrinth.com/data/8BmcQJ2H/012d1aadbc754995de66e8c149a56aa10b63fe05_96.webp",
-   "page": "https://modrinth.com/project/geckolib"
+   "page": "https://modrinth.com/project/geckolib",
+   "library": true
   },
   {
    "path": "mods/goldenhopper-fabric-26.2-1.7.0.jar",
@@ -737,7 +749,8 @@
    "title": "libIPN",
    "desc": "Inventory Profiles Next GUI/Config library",
    "icon": "https://cdn.modrinth.com/data/onSQdWhM/feb2d62d9f150539bfd2a69d373866b1e643545c_96.webp",
-   "page": "https://modrinth.com/project/libipn"
+   "page": "https://modrinth.com/project/libipn",
+   "library": true
   },
   {
    "path": "mods/lithium-fabric-0.25.3+mc26.2.jar",
@@ -761,7 +774,8 @@
    "title": "Main Menu Credits",
    "desc": "Adds a way of adding information to the user's title screen.",
    "icon": "https://cdn.modrinth.com/data/qJDfP7WN/e2acf6f5e78b9d5a868256cc95f77a35affdeb4b_96.webp",
-   "page": "https://modrinth.com/project/main-menu-credits"
+   "page": "https://modrinth.com/project/main-menu-credits",
+   "library": true
   },
   {
    "path": "mods/mixintrace-1.0-26.1-universal.jar",
@@ -830,7 +844,8 @@
    "title": "More Culling",
    "desc": "A mod that changes how multiple types of culling are handled in order to improve performance",
    "icon": "https://cdn.modrinth.com/data/51shyZVL/c51b07193b56e952269ef50101d12aecba2b4747_96.webp",
-   "page": "https://modrinth.com/project/moreculling"
+   "page": "https://modrinth.com/project/moreculling",
+   "library": true
   },
   {
    "path": "mods/mru-1.0.41+26.2-fabric.jar",
@@ -842,7 +857,8 @@
    "title": "MRU",
    "desc": "A library mod used by Cassian and IMB11's mods to function.",
    "icon": "https://cdn.modrinth.com/data/SNVQ2c0g/82339bfc8a0a3a6a3c376f5c29555a378379cfa0_96.webp",
-   "page": "https://modrinth.com/project/mru"
+   "page": "https://modrinth.com/project/mru",
+   "library": true
   },
   {
    "path": "mods/notenoughanimations-fabric-1.12.5-mc26.2.jar",
@@ -902,7 +918,8 @@
    "title": "Text Placeholder API",
    "desc": "Placeholder and Text manipulation library for your Minecraft mods.",
    "icon": "https://cdn.modrinth.com/data/eXts2L7r/e9c9990896e6422bffc5f73d2c41b8f077348f83.png",
-   "page": "https://modrinth.com/project/placeholder-api"
+   "page": "https://modrinth.com/project/placeholder-api",
+   "library": true
   },
   {
    "path": "mods/polymer-bundled-0.17.5+26.2.jar",
@@ -914,7 +931,8 @@
    "title": "Polymer",
    "desc": "Library for creating better server side content!",
    "icon": "https://cdn.modrinth.com/data/xGdtZczs/icon.png",
-   "page": "https://modrinth.com/project/polymer"
+   "page": "https://modrinth.com/project/polymer",
+   "library": true
   },
   {
    "path": "mods/polytone-26.2-6.7.0-fabric.jar",
@@ -938,7 +956,8 @@
    "title": "Puzzle",
    "desc": "Adds resourcepack features and a GUI to configure OptiFine alternatives more conveniently.",
    "icon": "https://cdn.modrinth.com/data/3IuO68q1/7f24e545ac7779557dfffb89b6e0981d0c2d4a7e_96.webp",
-   "page": "https://modrinth.com/project/puzzle"
+   "page": "https://modrinth.com/project/puzzle",
+   "library": true
   },
   {
    "path": "mods/raid-restore-1.5.0.jar",
@@ -1116,7 +1135,8 @@
    "title": "Voice Chat Interaction",
    "desc": "Voice chat skulk sensor activation and warden detection",
    "icon": "https://cdn.modrinth.com/data/qsSP2ZZ0/icon.png",
-   "page": "https://modrinth.com/project/voice-chat-interaction"
+   "page": "https://modrinth.com/project/voice-chat-interaction",
+   "library": true
   },
   {
    "path": "mods/visuality-0.7.15+26.3.jar",
@@ -1152,7 +1172,8 @@
    "title": "YetAnotherConfigLib (YACL)",
    "desc": "A builder-based configuration library for Minecraft!",
    "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
-   "page": "https://modrinth.com/project/yacl"
+   "page": "https://modrinth.com/project/yacl",
+   "library": true
   },
   {
    "path": "mods/zoomify-2.16.1+26.2.jar",

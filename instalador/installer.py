@@ -17,7 +17,7 @@ try:
 except ImportError:
     winsound = None
 
-INSTALLER_VERSION = 2
+INSTALLER_VERSION = 3
 GITHUB = 'murilogoncalvesdelima01-star/marcos-jeeves-modpack'
 NAME = 'Marcos Jeeves Edition'
 STATE_FILE = '.marcos-jeeves-instalado.json'
@@ -604,6 +604,12 @@ class App:
         self.q = queue.Queue()
         self.canvas.bind('<Motion>', self.on_move)
         self.canvas.bind('<Button-1>', self.on_click)
+        self.canvas.bind('<MouseWheel>', self.on_wheel)
+        self.canvas.bind('<B1-Motion>', self.on_drag)
+        self.scroll = 0
+        self.icons = {}
+        self.icon_slots = []
+        self.icons_loading = False
         self.img_id = self.canvas.create_image(0, 0, anchor='nw')
         self.man_state, self.man_err = 'loading', ''
         self.load_manifest()
@@ -637,6 +643,154 @@ class App:
         if v < MAN['version']:
             return 'versão %d instalada - tem a %d nova pra atualizar!' % (v, MAN['version'])
         return 'versão %d instalada - em dia' % v
+
+    # ------------------------------------------------------------- aba "Ver mods"
+    ROW = 24          # altura de cada linha (pixels do Minecraft)
+    LIST_Y0, LIST_Y1 = 56, 284
+
+    def mod_rows(self):
+        if MAN is None:
+            return []
+        fs = [f for f in MAN['files'] if f.get('kind') in ('mod', 'resourcepack', 'shader')
+              and not f['path'].endswith('.txt')]
+        rows = []
+        for kind, label in (('mod', 'Mods'), ('resourcepack', 'Resource packs'), ('shader', 'Shader')):
+            part = sorted([f for f in fs if f['kind'] == kind], key=lambda f: (f.get('title') or f['path']).lower())
+            if part:
+                rows.append(('head', '%s (%d)' % (label, len(part))))
+                rows += [('item', f) for f in part]
+        return rows
+
+    def max_scroll(self):
+        vis = (self.LIST_Y1 - self.LIST_Y0) // self.ROW
+        return max(0, len(self.mod_rows()) - vis)
+
+    def on_wheel(self, e):
+        if self.screen != 'mods':
+            return
+        self.scroll = max(0, min(self.max_scroll(), self.scroll - int(e.delta / 120) * 3))
+        self.dirty = True
+
+    def on_drag(self, e):
+        # arrastar a barra de rolagem
+        if self.screen != 'mods' or not getattr(self, 'bar', None):
+            return
+        x0, y0, h = self.bar
+        if abs(e.x / self.S - x0) > 12:
+            return
+        frac = (e.y / self.S - y0) / max(1, h)
+        self.scroll = max(0, min(self.max_scroll(), round(frac * self.max_scroll())))
+        self.dirty = True
+
+    def icon_key(self, f):
+        return f.get('icon') or '__padrao__'
+
+    def icon_file(self, url):
+        return os.path.join(os.path.dirname(CACHE), 'icones', hashlib.sha1(url.encode()).hexdigest() + '.png')
+
+    def icon_img(self, key):
+        if key in self.icons:
+            return self.icons[key]
+        sz = 18 * self.S
+        im = None
+        if key == '__padrao__':
+            im = Image.open(os.path.join(ASSETS, 'icon.png')).convert('RGBA')
+        else:
+            p = self.icon_file(key)
+            if os.path.exists(p):
+                try:
+                    im = Image.open(p).convert('RGBA')
+                except Exception:
+                    im = None
+        if im is None:
+            ph = Image.new('RGBA', (sz, sz), (60, 60, 60, 255))
+            ImageDraw.Draw(ph).rectangle((0, 0, sz - 1, sz - 1), outline=(110, 110, 110, 255), width=2)
+            return ph
+        small = max(im.size) <= 32
+        im = im.resize((sz, sz), Image.NEAREST if small else Image.LANCZOS)
+        self.icons[key] = im
+        return im
+
+    def load_icons(self):
+        if self.icons_loading:
+            return
+        self.icons_loading = True
+        urls = sorted({f['icon'] for k, f in self.mod_rows() if k == 'item' and f.get('icon')})
+
+        def get(u):
+            p = self.icon_file(u)
+            if os.path.exists(p):
+                return
+            try:
+                os.makedirs(os.path.dirname(p), exist_ok=True)
+                data = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20).read()
+                im = Image.open(io.BytesIO(data)).convert('RGBA')
+                if max(im.size) > 64:
+                    im.thumbnail((64, 64), Image.LANCZOS)
+                im.save(p)
+                self.icons.pop(u, None)
+                self.q.put(('__icon__', None))
+            except Exception:
+                pass
+
+        def work():
+            with ThreadPoolExecutor(8) as ex:
+                list(ex.map(get, urls))
+            self.icons_loading = False
+        threading.Thread(target=work, daemon=True).start()
+
+    def fit(self, s, maxw):
+        s = ' '.join((s or '').split())
+        if self.font.width(s) <= maxw:
+            return s
+        while s and self.font.width(s + '...') > maxw:
+            s = s[:-1]
+        return s.rstrip() + '...'
+
+    def draw_mods(self, img):
+        W, H = self.W // self.S, self.H // self.S
+        self.panel(img, 30, 26, W - 31, 292)
+        rows = self.mod_rows()
+        n_cfg = sum(1 for f in MAN['files'] if f.get('kind') == 'config')
+        self.text(img, W // 2, 33, 'O que vem no modpack (versão %d)' % MAN['version'], (255, 255, 160), center=True)
+        self.text(img, W // 2, 43, '+ %d arquivos de configuração e o server já salvo no Multiplayer' % n_cfg,
+                  (130, 130, 130), center=True)
+        vis = (self.LIST_Y1 - self.LIST_Y0) // self.ROW
+        self.scroll = max(0, min(self.max_scroll(), self.scroll))
+        self.icon_slots = []
+        x0, tx = 44, 66
+        right = W - 52
+        d = ImageDraw.Draw(img)
+        for i, (k, v) in enumerate(rows[self.scroll:self.scroll + vis]):
+            y = self.LIST_Y0 + i * self.ROW
+            if k == 'head':
+                self.text(img, x0, y + 9, v, (255, 255, 85))
+                d.line((x0, y + 19, right, y + 19), fill=(255, 255, 85, 90))
+                continue
+            f = v
+            self.icon_slots.append((x0, y + 2, self.icon_key(f)))
+            src = 'GitHub' if 'github' in f.get('url', '') else 'Modrinth'
+            mb = f['size'] / 1e6
+            info = '%s - %s' % (src, ('%.1f MB' % mb) if mb >= 0.1 else ('%d KB' % max(1, f['size'] // 1000)))
+            title = self.fit(f.get('title') or os.path.basename(f['path']), right - tx - self.font.width(info) - 8)
+            self.text(img, tx, y + 3, title)
+            self.text(img, right - self.font.width(info), y + 3, info, (110, 110, 110))
+            desc = f.get('desc') or os.path.basename(f['path'])
+            if f.get('optional') == 'shaders':
+                desc = '(opcional) ' + desc
+            self.text(img, tx, y + 13, self.fit(desc, right - tx), (160, 160, 160))
+        bx, by0, by1 = W - 44, self.LIST_Y0, self.LIST_Y1
+        d.rectangle((bx, by0, bx + 5, by1), fill=(0, 0, 0, 200))
+        ms = self.max_scroll()
+        if ms > 0:
+            th = max(12, int((by1 - by0) * vis / len(rows)))
+            ty = by0 + int((by1 - by0 - th) * self.scroll / ms)
+            d.rectangle((bx, ty, bx + 5, ty + th), fill=(128, 128, 128, 255))
+            d.rectangle((bx, ty, bx + 4, ty + th - 1), fill=(192, 192, 192, 255))
+            d.rectangle((bx + 1, ty + 1, bx + 4, ty + th - 1), fill=(160, 160, 160, 255))
+        self.bar = (bx + 2, by0, by1 - by0)
+        self.text(img, 32, 295, 'Rola com a roda do mouse', (150, 150, 150))
+        self.button(img, 'mods_back', W // 2 - 75, 302, 150, 'Voltar')
 
     # ------------------------------------------------------------- utilidades de desenho
     def text(self, img, x, y, s, color=(255, 255, 255), center=False):
@@ -704,13 +858,13 @@ class App:
             self.checkbox(img, 'shaders', 110, 259, 'Shaders (Complementary)', 'desliga se o PC for fraco')
             ok = any(self.opts.get(k) for k in ('prism', 'official', 'others', 'mrpack', 'folder'))
             if self.man_state == 'err':
-                self.button(img, 'retry', W // 2 - 154, 302, 150, 'Tentar de novo')
+                self.button(img, 'retry', W // 2 - 170, 302, 110, 'Tentar de novo')
                 self.text(img, 2, H - 10, 'Sem conexão com o GitHub. Confere a internet.', (255, 85, 85))
             else:
                 marc = [k for k in ('prism', 'official', 'others', 'folder') if self.opts.get(k)]
                 upd = (self.man_state == 'ok' and bool(marc) and not self.opts.get('mrpack')
                        and all(self.installed(k) is not None for k in marc))
-                self.button(img, 'install', W // 2 - 154, 302, 150, 'Atualizar' if upd else 'Instalar',
+                self.button(img, 'install', W // 2 - 170, 302, 110, 'Atualizar' if upd else 'Instalar',
                             ok and self.man_state == 'ok')
                 if self.man_state == 'loading':
                     self.text(img, 2, H - 10, 'Lendo a lista do modpack no GitHub...', (170, 170, 170))
@@ -719,7 +873,10 @@ class App:
                         NAME, MAN['version'], MAN['minecraft']), (255, 255, 255))
                     if MAN.get('instalador_versao', 0) > INSTALLER_VERSION:
                         self.text(img, 2, H - 21, 'Tem um instalador novo no GitHub! Baixa lá.', (255, 255, 85))
-            self.button(img, 'quit', W // 2 + 4, 302, 150, 'Sair')
+            self.button(img, 'mods', W // 2 - 55, 302, 110, 'Ver mods', self.man_state == 'ok')
+            self.button(img, 'quit', W // 2 + 60, 302, 110, 'Sair')
+        elif self.screen == 'mods':
+            self.draw_mods(img)
         elif self.screen == 'busy':
             self.text(img, W // 2, 150, 'Instalando o ' + NAME, (255, 255, 255), center=True)
             self.text(img, W // 2, 168, self.status, (170, 170, 170), center=True)
@@ -765,6 +922,10 @@ class App:
             self.button(img, 'install', W // 2 - 154, 262, 150, 'Já fechei')
             self.button(img, 'back', W // 2 + 4, 262, 150, 'Voltar')
         self.ui = img.resize((self.W, self.H), Image.NEAREST)
+        if self.screen == 'mods':
+            for (x, y, key) in self.icon_slots:
+                ic = self.icon_img(key)
+                self.ui.paste(ic, (x * self.S, y * self.S), ic)
 
     def wrap(self, s, maxw):
         out, cur = [], ''
@@ -829,6 +990,11 @@ class App:
         elif k == 'quit':
             self.root.destroy()
             return
+        elif k == 'mods':
+            self.screen, self.scroll = 'mods', 0
+            self.load_icons()
+        elif k == 'mods_back':
+            self.screen = 'main'
         elif k == 'retry':
             self.load_manifest()
         elif k == 'back':
@@ -889,7 +1055,9 @@ class App:
         try:
             while True:
                 s, f = self.q.get_nowait()
-                if s == '__man__':
+                if s == '__icon__':
+                    pass
+                elif s == '__man__':
                     self.man_state = 'ok'
                 elif s == '__manerr__':
                     self.man_state, self.man_err = 'err', f

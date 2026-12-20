@@ -207,6 +207,7 @@ def save_icon(h, data):
 
 
 local_of = {p: l for p, l, k in items}
+LIBNAME = re.compile(r'(\bAPI\b|\bLib\b|Library|Framework|Config ?Lib|\bcore\b)', re.I)
 for e in files:
     if e['kind'] not in ('mod', 'resourcepack', 'shader') or e['path'].endswith('.txt'):
         continue
@@ -215,6 +216,9 @@ for e in files:
     if pj:
         e['title'], e['desc'], e['icon'] = pj['title'], pj.get('description', ''), pj.get('icon_url')
         e['page'] = 'https://modrinth.com/project/' + pj.get('slug', pj['id'])
+        cats = set(pj.get('categories', [])) | set(pj.get('additional_categories', []))
+        if 'library' in cats or LIBNAME.search(e['title']):
+            e['library'] = True
         continue
     name = os.path.basename(e['path'])
     e['title'], e['desc'] = re.sub(r'\.(jar|zip)$', '', clean(name)), ''
@@ -224,6 +228,9 @@ for e in files:
             fm = json.loads(z.read('fabric.mod.json').decode('utf-8', 'ignore'), strict=False)
             e['title'] = fm.get('name') or e['title']
             e['desc'] = fm.get('description', '')
+            badges = (((fm.get('custom') or {}).get('modmenu') or {}).get('badges') or [])
+            if 'library' in badges or LIBNAME.search(e['title']):
+                e['library'] = True
             ic = fm.get('icon')
             if isinstance(ic, dict):
                 ic = ic[max(ic, key=lambda k: int(k))]
@@ -248,7 +255,8 @@ mpath = os.path.join(REPO, 'manifest.json')
 old = json.load(open(mpath, encoding='utf-8')) if os.path.exists(mpath) else {'version': 0, 'files': []}
 old_set = {json.dumps(f, sort_keys=True) for f in old['files']}
 new_set = {json.dumps(f, sort_keys=True) for f in files}
-if old_set == new_set and old.get('minecraft') == mc_ver and old.get('loader') == loader:
+if (old_set == new_set and old.get('minecraft') == mc_ver and old.get('loader') == loader
+        and old.get('instalador_versao') == CFG['instalador_versao']):
     print('Nada mudou desde a versão %s. Nada pra publicar.' % old['version'])
     sys.exit(0)
 
