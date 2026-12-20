@@ -1,21 +1,5 @@
 [
  {
-  "img": "img/pano/0.jpg",
-  "legenda": ""
- },
- {
-  "img": "img/pano/1.jpg",
-  "legenda": ""
- },
- {
-  "img": "img/pano/2.jpg",
-  "legenda": ""
- },
- {
-  "img": "img/pano/3.jpg",
-  "legenda": ""
- },
- {
   "img": "prints/print-01.jpg",
   "legenda": ""
  },
@@ -28,11 +12,27 @@
   "legenda": ""
  },
  {
+  "img": "img/pano/3.jpg",
+  "legenda": ""
+ },
+ {
   "img": "prints/print-04.jpg",
   "legenda": ""
  },
  {
   "img": "prints/print-05.jpg",
+  "legenda": ""
+ },
+ {
+  "img": "prints/print-06.jpg",
+  "legenda": ""
+ },
+ {
+  "img": "prints/print-07.jpg",
+  "legenda": ""
+ },
+ {
+  "img": "prints/print-08.jpg",
   "legenda": ""
  }
 ]

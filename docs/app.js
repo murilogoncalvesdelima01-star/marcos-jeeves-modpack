@@ -41,14 +41,6 @@ function frame(t) {
 }
 requestAnimationFrame(frame);
 
-// ------------------------------------------------------------ copiar IP
-document.getElementById('copy').addEventListener('click', async e => {
-  const ip = document.getElementById('ip').textContent;
-  try { await navigator.clipboard.writeText(ip); e.target.textContent = 'Copiado!'; }
-  catch { e.target.textContent = 'Seleciona e copia'; }
-  setTimeout(() => (e.target.textContent = 'Copiar'), 1800);
-});
-
 // ------------------------------------------------------------ galeria + lightbox
 const lb = document.getElementById('lightbox');
 function openLb(src, cap) {
