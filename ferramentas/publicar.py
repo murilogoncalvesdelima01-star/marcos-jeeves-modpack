@@ -143,7 +143,9 @@ for p, local, kind in items:
         e['optional'] = 'shaders'
     v = mr.get(h)
     f = v and next((x for x in v['files'] if x['hashes'].get('sha1') == h), None)
-    if f:
+    if e['size'] == 0:
+        e['empty'] = True          # GitHub não aceita arquivo vazio; o instalador cria na hora
+    elif f:
         e['url'] = f['url']
         e['sha512'] = f['hashes'].get('sha512')
     else:
