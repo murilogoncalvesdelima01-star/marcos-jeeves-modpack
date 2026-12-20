@@ -17,7 +17,7 @@ try:
 except ImportError:
     winsound = None
 
-INSTALLER_VERSION = 3
+INSTALLER_VERSION = 4
 GITHUB = 'murilogoncalvesdelima01-star/marcos-jeeves-modpack'
 NAME = 'Marcos Jeeves Edition'
 STATE_FILE = '.marcos-jeeves-instalado.json'
@@ -119,6 +119,18 @@ def game_dirs(opts):
     if opts.get('folder'):
         out['folder'] = opts['folder']
     return out
+
+
+def unlock(path):
+    """tira 'oculto' e 'somente leitura' (o Windows não deixa sobrescrever arquivo oculto)."""
+    if not os.path.exists(path):
+        return
+    try:
+        if os.name == 'nt':
+            ctypes.windll.kernel32.SetFileAttributesW(str(path), 0x80)
+        os.chmod(path, 0o666)
+    except Exception:
+        pass
 
 
 def read_state(gd):
@@ -242,6 +254,7 @@ class Installer:
 
     def put(self, f, dst):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
+        unlock(dst)
         if f.get('empty'):
             open(dst, 'wb').close()
         else:
@@ -286,6 +299,7 @@ class Installer:
             lines = [l for l in lines if not l.startswith('resourcePacks:') and not l.startswith('incompatibleResourcePacks:')]
             if lines and not lines[-1].endswith('\n'):
                 lines[-1] += '\n'
+            unlock(opt)
             open(opt, 'w', encoding='utf-8').writelines(lines + want + ['incompatibleResourcePacks:[]\n'])
         sv = os.path.join(gd, 'servers.dat')
         if not os.path.exists(sv):
@@ -301,6 +315,7 @@ class Installer:
                         props[k] = v
             props['shaderPack'] = MAN['shader']
             props['enableShaders'] = 'true'
+            unlock(ip)
             open(ip, 'w', encoding='utf-8').write(''.join('%s=%s\n' % kv for kv in props.items()))
         state = {'version': MAN['version'], 'shaders': bool(self.o.get('shaders')),
                  'files': {f['path']: f['sha1'] for f in self.files}}
