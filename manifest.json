@@ -1,6 +1,6 @@
 {
  "name": "Marcos Jeeves Edition",
- "version": 4,
+ "version": 5,
  "minecraft": "26.2",
  "loader": "0.19.5",
  "shader": "ComplementaryReimagined_r5.9.3.zip",
@@ -20,14 +20,14 @@
    "page": "https://modrinth.com/project/audaki-cart-engine"
   },
   {
-   "path": "mods/ActionsAndStuff-1_13-port3-26.2.jar",
-   "sha1": "3b4fe6e010e09ecdd386ba32681a32482c7001e4",
-   "size": 80936130,
+   "path": "mods/ActionsAndStuff-1_13-port4-26.2.jar",
+   "sha1": "23d281f7b8d3cb111dd2e3206bf2e79adb9c99c3",
+   "size": 80936368,
    "kind": "mod",
-   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/3b4fe6e010e09ecdd386ba32681a32482c7001e4",
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/23d281f7b8d3cb111dd2e3206bf2e79adb9c99c3",
    "title": "Actions & Beyond",
    "desc": "Actions & Beyond 1.13, ported from Minecraft 26.3 to 26.2 (26.2 compatibility layer: com.ans.compat).",
-   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/3b4fe6e010e09ecdd386ba32681a32482c7001e4.png"
+   "icon": "https://raw.githubusercontent.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/main/icones/23d281f7b8d3cb111dd2e3206bf2e79adb9c99c3.png"
   },
   {
    "path": "mods/AmbientSounds_FABRIC_v6.3.6_mc26.2.jar",
@@ -2628,6 +2628,13 @@
    "size": 3212,
    "kind": "config",
    "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/bdad014a3e34cf60fbdccb7519933f462f05c5bc"
+  },
+  {
+   "path": "data/fabric_default_resource_packs.json",
+   "sha1": "ae7e35547b5b14c85911acbc36a43b6895382563",
+   "size": 48,
+   "kind": "config",
+   "url": "https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/download/arquivos/ae7e35547b5b14c85911acbc36a43b6895382563"
   },
   {
    "path": "_templates/options.txt",

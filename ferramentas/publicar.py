@@ -76,6 +76,10 @@ for sub in ('config', 'defaultconfigs'):
             if SKIP.search(rel) or SKIP.search(f):
                 continue
             items.append((sub + '/' + rel, full, 'config'))
+# packs que o Fabric liga sozinho na 1a vez: sem isso o jogo recarrega ao abrir
+fdp = os.path.join(GAME, 'data', 'fabric_default_resource_packs.json')
+if os.path.isfile(fdp):
+    items.append(('data/fabric_default_resource_packs.json', fdp, 'config'))
 
 print('Arquivos na instância:', len(items))
 hashes = {p: sha1_of(l) for p, l, k in items}
