@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+instalador/build/
+instalador/dist/
