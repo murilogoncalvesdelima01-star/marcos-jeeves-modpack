@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Marcos Jeeves Edition</title>
+<meta name="description" content="Modpack do server Marcos Jeeves: baixa o instalador e entra no server.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="scene" id="scene">
+    <div class="cube" id="cube">
+      <img class="face f0" src="img/pano/0.jpg" alt="">
+      <img class="face f1" src="img/pano/1.jpg" alt="">
+      <img class="face f2" src="img/pano/2.jpg" alt="">
+      <img class="face f3" src="img/pano/3.jpg" alt="">
+      <img class="face f4" src="img/pano/4.jpg" alt="">
+      <img class="face f5" src="img/pano/5.jpg" alt="">
+    </div>
+  </div>
+  <div class="hero-content">
+    <div class="logo-wrap">
+      <img class="logo" src="img/logo.png" alt="Minecraft Marcos Jeeves Edition">
+      <span class="splash" id="splash">kuku</span>
+    </div>
+    <a class="mc-btn big" id="download" href="https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack/releases/latest/download/Instalador.Marcos.Jeeves.Edition.exe">Baixar o instalador</a>
+    <p class="sub">Windows &middot; <span id="ver">Minecraft 26.2 &middot; Fabric</span></p>
+    <div class="ip">
+      <span class="ip-label">IP do server</span>
+      <code id="ip">MarcosJeevesX.aternos.me</code>
+      <button class="mc-btn small" id="copy">Copiar</button>
+    </div>
+  </div>
+  <div class="hero-version">Marcos Jeeves Edition</div>
+</header>
+
+<main>
+  <section class="panel" id="como">
+    <h2>Como instalar</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><div><b>Baixa o instalador</b> no botão lá em cima e abre ele.<br><small>Se o Windows disser "o Windows protegeu o computador", clica em <i>Mais informações</i> e depois em <i>Executar assim mesmo</i>.</small></div></li>
+      <li><span class="n">2</span><div><b>Marca o seu launcher</b>: Prism, launcher oficial, TLauncher/SKLauncher/Legacy ou outro (escolhendo a pasta). Também dá pra gerar um <code>.mrpack</code> pro Modrinth App e afins.</div></li>
+      <li><span class="n">3</span><div><b>Clica em Instalar</b>, abre o launcher e entra no server. O IP já fica salvo no Multiplayer.</div></li>
+      <li><span class="n">4</span><div><b>Saiu atualização?</b> É só abrir o instalador de novo: ele baixa só o que mudou.</div></li>
+    </ol>
+  </section>
+
+  <section class="panel" id="prints">
+    <h2>Prints do server</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section class="panel" id="instalador">
+    <h2>O instalador</h2>
+    <div class="gallery two">
+      <figure><img src="img/instalador-1.jpg" alt="Tela principal do instalador" loading="lazy"><figcaption>Escolhe onde instalar</figcaption></figure>
+      <figure><img src="img/instalador-2.jpg" alt="Lista de mods no instalador" loading="lazy"><figcaption>Dá pra ver tudo que vem no pack</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="panel" id="mods">
+    <h2>Mods <span class="count" id="modcount"></span></h2>
+    <p class="note" id="modnote">Carregando a lista do GitHub...</p>
+    <div class="mods" id="modlist"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Modpack feito pro server <b>Marcos Jeeves</b>. Não é um produto oficial do Minecraft nem da Mojang.</p>
+  <p><a href="https://github.com/murilogoncalvesdelima01-star/marcos-jeeves-modpack">Código no GitHub</a> &middot; fonte <a href="https://github.com/IdreesInc/Monocraft">Monocraft</a> (OFL)</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden><img id="lbimg" alt=""><span id="lbcap"></span></div>
+
+<script src="app.js"></script>
+</body>
+</html>
